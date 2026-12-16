@@ -1,0 +1,16 @@
+# Lean 4 build cache
+lean/.lake/
+
+# Dashboard dependencies & build output
+dashboard/node_modules/
+dashboard/dist/
+
+# Cached raw scraped corpora (reproducible via tools/fetch_*.py)
+data/raw/
+data/lawdb/
+
+# Python & OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+*.log

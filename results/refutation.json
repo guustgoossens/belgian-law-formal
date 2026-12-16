@@ -1,0 +1,1622 @@
+[
+  {
+    "candKey": "ref:ARBEIDSWET:art_11bis:artikel 26bis, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 26bis, § 1 of the Labour Act of 16 March 1971 ('arbeidswet van 16 maart 1971'), not internal to the 3 July 1978 Employment Contracts Act."
+  },
+  {
+    "candKey": "ref:ARBEIDSWET:art_27:artikel 20ter",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 20ter of the Labour Act of 16 March 1971 ('arbeidswet van 16 maart 1971'), not internal to the 3 July 1978 Employment Contracts Act."
+  },
+  {
+    "candKey": "ref:BTW-KB1:art_24bis:artikel 54",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 54 'van het Wetboek' (VAT Code / WBTW), not internal to Royal Decree No. 1."
+  },
+  {
+    "candKey": "ref:BTW-KB1:art_24ter:artikel 54bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 54bis 'van het Wetboek' (VAT Code / WBTW), not internal to Royal Decree No. 1."
+  },
+  {
+    "candKey": "ref:BTW-KB1:art_26bis:artikel 63",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 63quater, para. 1 of EU Implementing Regulation 282/2011; space before 'quater' caused parser to read 'artikel 63' as internal."
+  },
+  {
+    "candKey": "ref:BWHI:art_9:artikel 32ter",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Amending clause in Budget Law 1980080802 (mislabeled BWHI) modifying/inserting artikel 32ter in another code ('van hetzelfde Wetboek'/'van dezelfde wet')."
+  },
+  {
+    "candKey": "ref:BWHI:art_45:artikel 333bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Amending clause in Budget Law 1980080802 (mislabeled BWHI) modifying/inserting artikel 333bis in another code ('van hetzelfde Wetboek'/'van dezelfde wet')."
+  },
+  {
+    "candKey": "ref:BWHI:art_108:Artikel 16bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Amending clause in Budget Law 1980080802 (mislabeled BWHI) modifying/inserting Artikel 16bis in another code ('van hetzelfde Wetboek'/'van dezelfde wet')."
+  },
+  {
+    "candKey": "ref:BWHI:art_156:artikel 22, § 3",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External reference to Art. 22, § 3 of the Royal Decree of 19 Nov 1970 on miners' invalidity pensions (inside Budget Law 1980080802, mislabeled BWHI), not internal Art. 22."
+  },
+  {
+    "candKey": "ref:BWHI:art_205:artikel 6bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Amending clause in Budget Law 1980080802 (mislabeled BWHI) modifying/inserting artikel 6bis in another code ('van hetzelfde Wetboek'/'van dezelfde wet')."
+  },
+  {
+    "candKey": "ref:BWHI:art_227:artikel 01.05",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to budget line Art. 01.05 of the 1980 Interior Ministry budget (inside Budget Law 1980080802, mislabeled BWHI), not an internal article."
+  },
+  {
+    "candKey": "ref:BWHI:art_228:artikel 01.05",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to budget line Art. 01.05 of the 1980 Interior Ministry budget (inside Budget Law 1980080802, mislabeled BWHI), not an internal article."
+  },
+  {
+    "candKey": "ref:EFACTUUR-WET:art_3:artikel 53",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "EFACTUUR-WET (Law of 6 Feb 2024) is an amending statute; art_3 amends WBTW Art. 53 or WIB 92 Art. 194octies and cites artikel 53 inside the amended code."
+  },
+  {
+    "candKey": "ref:EFACTUUR-WET:art_3:artikel 56",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "EFACTUUR-WET (Law of 6 Feb 2024) is an amending statute; art_3 amends WBTW Art. 53 or WIB 92 Art. 194octies and cites artikel 56 inside the amended code."
+  },
+  {
+    "candKey": "ref:EFACTUUR-WET:art_3:artikel 50, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "EFACTUUR-WET (Law of 6 Feb 2024) is an amending statute; art_3 amends WBTW Art. 53 or WIB 92 Art. 194octies and cites artikel 50, § 1 inside the amended code."
+  },
+  {
+    "candKey": "ref:EFACTUUR-WET:art_3:artikel 44",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "EFACTUUR-WET (Law of 6 Feb 2024) is an amending statute; art_3 amends WBTW Art. 53 or WIB 92 Art. 194octies and cites artikel 44 inside the amended code."
+  },
+  {
+    "candKey": "ref:EFACTUUR-WET:art_3:artikel 53quater, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "EFACTUUR-WET (Law of 6 Feb 2024) is an amending statute; art_3 amends WBTW Art. 53 or WIB 92 Art. 194octies and cites artikel 53quater, § 1 inside the amended code."
+  },
+  {
+    "candKey": "ref:EFACTUUR-WET:art_3:artikel 53quater, § 4",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "EFACTUUR-WET (Law of 6 Feb 2024) is an amending statute; art_3 amends WBTW Art. 53 or WIB 92 Art. 194octies and cites artikel 53quater, § 4 inside the amended code."
+  },
+  {
+    "candKey": "ref:EFACTUUR-WET:art_3:artikel 22bis, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "EFACTUUR-WET (Law of 6 Feb 2024) is an amending statute; art_3 amends WBTW Art. 53 or WIB 92 Art. 194octies and cites artikel 22bis, § 1 inside the amended code."
+  },
+  {
+    "candKey": "ref:EFACTUUR-WET:art_5:Artikel 64ter",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "EFACTUUR-WET (Law of 6 Feb 2024) is an amending statute; art_5 amends WBTW Art. 53 or WIB 92 Art. 194octies and cites Artikel 64ter inside the amended code."
+  },
+  {
+    "candKey": "ref:GW:art_103:artikel 103 van de Grondwet",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Legitimate self-reference addressing concurrent application of Arts. 103 and 125 and citing the transitional Law of 17 Dec 1996 implementing Art. 103 of the Constitution."
+  },
+  {
+    "candKey": "ref:GW:art_125:artikel 125 van de Grondwet",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Legitimate self-reference addressing concurrent/dual application of Art. 125 and citing the transitional Special Law of 28 Feb 1997 implementing Art. 125 of the Constitution."
+  },
+  {
+    "candKey": "ref:KB-BOEKH:art_14:wet van 17 juli 1975 op de boekhouding",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Express repealing clause ('Worden opgeheven') abrogating the 1983 Royal Decree executing the 17 July 1975 Accounting Law, not an operative stale reference."
+  },
+  {
+    "candKey": "ref:KB-WVV:art_3:77:Wetboek van vennootschappen",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Cites current WVV Arts. 12:2, 12:3, and 12:7 (FR correctly reads 'Code des sociétés et des associations'); only matched the legacy regex due to a Dutch drafting typo 'of' for 'en' ('Wetboek van vennootschappen of verenigingen')."
+  },
+  {
+    "candKey": "ref:STRAFWET-2024:art_371:artikel 2.4.5.6",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 2.4.5.6 of the Belgian Shipping Code ('Belgisch Scheepvaartwetboek'), not internal to the 2024 Criminal Code."
+  },
+  {
+    "candKey": "ref:STRAFWET-2024:art_371:artikel 4.5.2.2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 4.5.2.2 of the Belgian Shipping Code ('Belgisch Scheepvaartwetboek'), not internal to the 2024 Criminal Code."
+  },
+  {
+    "candKey": "ref:STRAFWET-2024:art_371:artikel 2.4.5.5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 2.4.5.5 of the Belgian Shipping Code ('Belgisch Scheepvaartwetboek'), not internal to the 2024 Criminal Code."
+  },
+  {
+    "candKey": "ref:STRAFWET-2024:art_371:artikel 4.1.2.17, § 2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 4.1.2.17, § 2 of the Belgian Shipping Code ('Belgisch Scheepvaartwetboek'), not internal to the 2024 Criminal Code."
+  },
+  {
+    "candKey": "ref:STRAFWET-2024:art_419:artikel 2.5.2.3",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 2.5.2.3 of the Belgian Shipping Code ('Belgisch Scheepvaartwetboek'), not internal to the 2024 Criminal Code."
+  },
+  {
+    "candKey": "ref:STRAFWET-2024:art_478:artikel 1907ter",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 1907ter of the Old Civil Code ('oud Burgerlijk Wetboek'), not internal to the 2024 Criminal Code."
+  },
+  {
+    "candKey": "ref:WER:art_iii.14:Wetboek van Vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active WER Art. III.14, 13° still excludes matters under Arts. 132–134 of the abolished 1999 Wetboek van Vennootschappen (Code des sociétés) in both NL and FR instead of the WVV."
+  },
+  {
+    "candKey": "ref:WER:art_iii.29:Wetboek van Vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active KBO data-list provision WER Art. III.29, 11°, a) still cites the abolished 1999 Wetboek van Vennootschappen (and 1921 VZW Act) in both NL and FR instead of the WVV."
+  },
+  {
+    "candKey": "ref:WER:art_iii.42:Wetboek van vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active KBO ex-officio strike-off rule WER Art. III.42, § 1, 4° still cites Arts. 2, 97, 98, and 100 of the abolished 1999 Wetboek van vennootschappen in both NL and FR instead of the WVV."
+  },
+  {
+    "candKey": "ref:WER:art_iii.91:Wetboek van Vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active consolidated-accounts rule for commercial public bodies WER Art. III.91, § 1 still mandates compliance with the abolished 1999 Wetboek van Vennootschappen in both NL and FR."
+  },
+  {
+    "candKey": "ref:WER:art_iii.94:Wetboek van Vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active ministerial accounting-derogation rule WER Art. III.94, § 1 still defines small companies by reference to the abolished 1999 Wetboek van Vennootschappen in both NL and FR."
+  },
+  {
+    "candKey": "ref:WER:art_iii.94:wet van 17 juli 1975 met betrekking tot de boekhouding",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active WER Art. III.94, § 2 still empowers the Minister of Justice to grant derogations from Arts. 4, 9, and 10 of the repealed Accounting Law of 17 July 1975 (codified into WER Book III)."
+  },
+  {
+    "candKey": "ref:WER:art_viii.11:wet van 17 juli 1975 op de boekhouding",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active WER Art. VIII.11 still requires the Bureau for Standardisation to keep accounts under the repealed Accounting Law of 17 July 1975 in both NL and FR."
+  },
+  {
+    "candKey": "ref:WER:art_xi.248/4:Wetboek van Vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active collecting-society governance rule WER Art. XI.248/4, § 2 still invokes abolished Art. 524bis of the 1999 Wetboek van Vennootschappen (management committee) in both NL and FR."
+  },
+  {
+    "candKey": "ref:WER:art_xi.248/5:Wetboek van Vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active collecting-society director-liability rule WER Art. XI.248/5 still incorporates Arts. 527 and 528 of the abolished 1999 Wetboek van Vennootschappen in both NL and FR."
+  },
+  {
+    "candKey": "ref:WER:art_xi.248/6:Wetboek van Vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active collecting-society annual-report rule WER Art. XI.248/6 still cites Arts. 95, 96, and 119 of the abolished 1999 Wetboek van Vennootschappen in both NL and FR."
+  },
+  {
+    "candKey": "ref:WER:art_xi.248/7:Wetboek van Koophandel",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Criminal-conviction disqualification list intentionally retaining historical financial-offence statutes (including Book I Title V of the old Commercial Code) so prior convictions remain disqualifying."
+  },
+  {
+    "candKey": "ref:WER:art_xi.248/9:Wetboek van Vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active collecting-society accounting rule WER Art. XI.248/9, § 3 still cites Arts. 92 and 93 of the abolished 1999 Wetboek van Vennootschappen in both NL and FR."
+  },
+  {
+    "candKey": "ref:WER:art_xi.248/12:Wetboek van Vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active close-links definition WER Art. XI.248/12, 2° still defines affiliated companies by reference to the abolished 1999 Wetboek van Vennootschappen in both NL and FR."
+  },
+  {
+    "candKey": "ref:WER:art_xi.273/13:Wetboek van Vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active statutory-auditor rule WER Art. XI.273/13, § 1 still incorporates the auditor provisions of the abolished 1999 Wetboek van Vennootschappen in both NL and FR."
+  },
+  {
+    "candKey": "ref:WER:art_xi.273/15:Wetboek van Vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active auditor-revocation notification rule WER Art. XI.273/15 still cites revocations carried out under the abolished 1999 Wetboek van Vennootschappen in both NL and FR."
+  },
+  {
+    "candKey": "ref:WER:art_xi.273/16:Wetboek van Vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active auditor whistleblowing duty WER Art. XI.273/16, b) still refers to infringements of the abolished 1999 Wetboek van Vennootschappen in both NL and FR."
+  },
+  {
+    "candKey": "ref:WER:art_xi.286:Wetboek van Vennootschappen",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active cooling-off restriction WER Art. XI.286, § 1 still defines a large company by reference to Art. 15 of the abolished 1999 Wetboek van Vennootschappen in both NL and FR."
+  },
+  {
+    "candKey": "ref:WVV:art_3:82/6:artikel 3:85/5",
+    "verdict": "confirmed_law",
+    "severity": "high",
+    "reason": "WVV Art. 3:82/6, § 1, 3° (L 2 Dec 2024 CSRD) cites non-existent Art. 3:85/5 in both NL and FR instead of Art. 3:82/5, which defines the consolidated sustainability assurance opinion."
+  },
+  {
+    "candKey": "ref:WVV:art_3:97:artikel VIII.57/2 van het Wetboek van economisch recht",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "WER Art. VIII.57/2 (Book VIII, Title 4/1 on independent assurance providers) was enacted by Ch. 7 of the CSRD Law of 2 Dec 2024 with deferred commencement by Royal Decree, so consolidated Justel WER omits it until commenced."
+  },
+  {
+    "candKey": "ref:WVV:art_12:14:Wetboek van koophandel",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active merger/demerger opposability rule WVV Art. 12:14 still cites Book II of the Wetboek van koophandel (repealed 1 Sept 2020 by the Belgian Shipping Code) in both NL and FR."
+  },
+  {
+    "candKey": "ref:WVV:art_12:98:Wetboek van koophandel",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active branch-contribution opposability rule WVV Art. 12:98 still cites Book II of the Wetboek van koophandel (repealed 1 Sept 2020 by the Belgian Shipping Code) in both NL and FR."
+  },
+  {
+    "candKey": "ref:VLC-1000016:art_8bis:art. 26",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Editorial note '(Zie art. 26 BVR 23 december 2011)' cites Art. 26 of the amending Flemish Government Decree of 23 Dec 2011, not VLC-1000016 Art. 26."
+  },
+  {
+    "candKey": "ref:VLC-1000160:art_1:artikel 59bis van de Grondwet",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active competence clause in Art. 1 of the 1994 VIPA Decree still cites pre-1994 Constitution Art. 59bis, renumbered to Arts. 127–129 in the 17 Feb 1994 Coordinated Constitution."
+  },
+  {
+    "candKey": "ref:VLC-1000160:art_16:artikel 2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLC-1000160 Art. 16 is an amending clause targeting the 1991 Elderly Care Decrees ('hetzelfde decreet'), not internal art_2."
+  },
+  {
+    "candKey": "ref:VLC-1000160:art_16:artikel 6",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLC-1000160 Art. 16 is an amending clause targeting the 1991 Elderly Care Decrees ('hetzelfde decreet'), not internal art_6."
+  },
+  {
+    "candKey": "ref:VLC-1000160:art_7bis:artikel 10",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Both source art_7bis and target art_10 share coordinated 2027 VIPA reform effective dates (source ends 2026-12-31, including repeal of art_8/1 before art_7ter's 2027-02-01 change), and ToekomstigeArtikelVersies includes amendments as well as repeals."
+  },
+  {
+    "candKey": "ref:VLC-1000160:art_8/1:artikel 7ter",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Both source art_8/1 and target art_7ter share coordinated 2027 VIPA reform effective dates (source ends 2026-12-31, including repeal of art_8/1 before art_7ter's 2027-02-01 change), and ToekomstigeArtikelVersies includes amendments as well as repeals."
+  },
+  {
+    "candKey": "ref:VLC-1000160:art_8/1:artikel 8",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Both source art_8/1 and target art_8 share coordinated 2027 VIPA reform effective dates (source ends 2026-12-31, including repeal of art_8/1 before art_7ter's 2027-02-01 change), and ToekomstigeArtikelVersies includes amendments as well as repeals."
+  },
+  {
+    "candKey": "ref:VLC-1000160:art_8:artikel 6",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Both source art_8 and target art_6 share coordinated 2027 VIPA reform effective dates (source ends 2026-12-31, including repeal of art_8/1 before art_7ter's 2027-02-01 change), and ToekomstigeArtikelVersies includes amendments as well as repeals."
+  },
+  {
+    "candKey": "ref:VLC-1000160:art_8:artikel 7bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Both source art_8 and target art_7bis share coordinated 2027 VIPA reform effective dates (source ends 2026-12-31, including repeal of art_8/1 before art_7ter's 2027-02-01 change), and ToekomstigeArtikelVersies includes amendments as well as repeals."
+  },
+  {
+    "candKey": "ref:VLC-1000183:art_38:artikel 30, § 2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLC-1000183 Art. 30 has a scheduled future amendment on 1 Jan 2027 (ToekomstigeArtikelVersies), not a repeal; the scraper conflated version end date 2026-12-31 with an article sunset."
+  },
+  {
+    "candKey": "ref:VLC-1000183:art_31:artikel 30, §2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLC-1000183 Art. 30 has a scheduled future amendment on 1 Jan 2027 (ToekomstigeArtikelVersies), not a repeal; the scraper conflated version end date 2026-12-31 with an article sunset."
+  },
+  {
+    "candKey": "ref:VLC-1000256:art_9:art. 28",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial amendment footnote '(verv. B.V.R. 28 november 2003, art. 28)' citing the amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000256:art_i:artikel 25",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 25 of the Royal Decree of 17 Aug 1957 on nursing diplomas, not internal to VLC-1000256."
+  },
+  {
+    "candKey": "ref:VLC-1000256:art_ii:art. 25",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 25 of the Royal Decree of 17 Aug 1957 on nursing diplomas, not internal to VLC-1000256."
+  },
+  {
+    "candKey": "ref:VLC-1000264:art_15bis:art. 23",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial amendment/repeal footnote in art_15bis citing art. 23 of an external amending/repealing decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000264:art_15ter:art. 24",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial amendment/repeal footnote in art_15ter citing art. 24 of an external amending/repealing decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000264:art_8:art. 20",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial amendment/repeal footnote in art_8 citing art. 20 of an external amending/repealing decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000296:art_5bis:art. 193",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial amendment/repeal footnote in art_5bis citing art. 193 of an external amending/repealing decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000296:art_16:art. 359",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial amendment/repeal footnote in art_16 citing art. 359 of an external amending/repealing decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000335:art_6:artikel 5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLC-1000335 Art. 5 is scheduled to be amended on 1 Jan 2027 (medical control rules), not repealed, so Art. 6's cross-reference remains valid."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_1:artikel 127",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial gloss '(Lees: artikel 127 van de gecoördineerde Grondwet)' pointing externally to Constitution Art. 127, not internal."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_21ter:art. 121",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_21ter citing art. 121 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_36ter:art. 112",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_36ter citing art. 112 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_36quater:art. 125",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_36quater citing art. 125 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_36quinquies:art. 125",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_36quinquies citing art. 125 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_37bis:art. 114",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_37bis citing art. 114 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_40sexies:art. 117",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_40sexies citing art. 117 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_50bis:art. 120",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_50bis citing art. 120 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_91bis:art. 130",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_91bis citing art. 130 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_100septies:art. 133",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_100septies citing art. 133 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_100octies:art. 133",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_100octies citing art. 133 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_100novies:art. 140",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_100novies citing art. 140 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_36:artikel 23bis, § 3",
+    "verdict": "confirmed_law",
+    "severity": "high",
+    "reason": "Art. 36, 3° of the Community Education Staff Decree (VLC-1000387) cites non-existent Art. 23bis, § 3 (and Art. 23, § 3) due to an unadapted copy-paste from the Subsidized Education Decree (VLC-1000388) instead of Art. 21, § 3 and Art. 21bis, § 3."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_40quinquiesdecies:artikel 22/19",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 22/19 of the Secondary Education Codex of 17 Dec 2010 ('Codex Secundair Onderwijs'), not internal."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_40quinquiesdecies:artikel 132",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 132 of the Primary Education Decree of 25 Feb 1997 ('decreet basisonderwijs'), not internal."
+  },
+  {
+    "candKey": "ref:VLC-1000387:art_40quinquiesdecies:artikel 138, §1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 138, §1 of the Primary Education Decree of 25 Feb 1997 ('decreet basisonderwijs'), not internal."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_1:artikel 127",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial gloss '(Lees: artikel 127 van de gecoördineerde Grondwet)' pointing externally to Constitution Art. 127, not internal."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_23ter:art. 148",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_23ter citing art. 148 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_31bis:art. 138",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_31bis citing art. 138 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_31ter:art. 149",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_31ter citing art. 149 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_32ter:art. 150",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_32ter citing art. 150 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_36:art. 142",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_36 citing art. 142 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_36:art. 121",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_36 citing art. 121 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_36quater:art. 143",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_36quater citing art. 143 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_46bis:art. 131",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_46bis citing art. 131 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_84sexies:art. 140",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_84sexies citing art. 140 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_84septies:art. 153",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_84septies citing art. 153 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_84octies:art. 153",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_84octies citing art. 153 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_84novies:art. 157",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial insertion/repeal footnote in art_84novies citing art. 157 of an external amending decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000388:art_36novies/5:artikel 22/19",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 22/19 of the Secondary Education Codex of 17 Dec 2010 ('Codex Secundair Onderwijs'), not internal."
+  },
+  {
+    "candKey": "ref:VLC-1000390:art_1:artikel 59bis van de Grondwet",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active competence clause in Art. 1 of Onderwijsdecreet IV still cites pre-1994 Constitution Art. 59bis (renumbered to Art. 127 in 1994; Vlaamse Codex adds an editorial '(Lees: artikel 127...)' gloss)."
+  },
+  {
+    "candKey": "ref:VLC-1000390:art_41:art. 182",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial amendment/repeal footnote in art_41 citing art. 182 of an external amending/repealing decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000390:art_79:art. 364",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial amendment/repeal footnote in art_79 citing art. 364 of an external amending/repealing decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000390:art_83:art. 366",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial amendment/repeal footnote in art_83 citing art. 366 of an external amending/repealing decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000390:art_85:art. 366",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial amendment/repeal footnote in art_85 citing art. 366 of an external amending/repealing decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000390:art_86:art. 366",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial amendment/repeal footnote in art_86 citing art. 366 of an external amending/repealing decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLC-1000390:art_87:art. 366",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Vlaamse Codex editorial amendment/repeal footnote in art_87 citing art. 366 of an external amending/repealing decree, not an internal reference."
+  },
+  {
+    "candKey": "ref:VLG-PROV:art_11:artikel 43",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Arts. 43–48 of the federal Tax Recovery Code of 13 April 2019 (WMGI), not internal to VLG-PROV."
+  },
+  {
+    "candKey": "ref:VCRO:art_5.6.14:artikel 5.1.0",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 5.1.0 of the Royal Decree of 28 Dec 1972 on regional zoning plans ('gewestplannen'), not internal to VCRO."
+  },
+  {
+    "candKey": "ref:VCRO:art_4.3.9:artikel 2.3.5, §1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 2.3.5, §1 of the Decree on Integrated Water Policy (coordinated 15 June 2018), not internal to VCRO."
+  },
+  {
+    "candKey": "ref:VCRO:art_2.2.6/1:artikel 2.1.61",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 2.1.61 of the Land Development Decree of 28 March 2014 ('decreet betreffende de landinrichting'), not internal to VCRO."
+  },
+  {
+    "candKey": "ref:VCRO:art_2.2.1:artikel 4.1.4",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 4.1.4 of the Environmental Policy Decree of 5 April 1995 (DABM), not internal to VCRO."
+  },
+  {
+    "candKey": "ref:VCRO:art_1.1.2:artikel 2.1.65",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 2.1.65 of the Land Development Decree of 28 March 2014 ('decreet betreffende de landinrichting'), not internal to VCRO."
+  },
+  {
+    "candKey": "ref:VCRO:art_1.1.2:artikel 2.1.61",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 2.1.61 of the Land Development Decree of 28 March 2014 ('decreet betreffende de landinrichting'), not internal to VCRO."
+  },
+  {
+    "candKey": "ref:VCRO:art_2.2.5:artikel 2.1.65",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 2.1.65 of the Land Development Decree of 28 March 2014 ('decreet betreffende de landinrichting'), not internal to VCRO."
+  },
+  {
+    "candKey": "ref:VCRO:art_2.6.5:artikel 2.1.65",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 2.1.65 of the Land Development Decree of 28 March 2014 ('decreet betreffende de landinrichting'), not internal to VCRO."
+  },
+  {
+    "candKey": "ref:VCRO:art_4.3.1:artikel 1.3.1.1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 1.3.1.1 of the Decree on Integrated Water Policy (coordinated 15 June 2018), not internal to VCRO."
+  },
+  {
+    "candKey": "ref:VCRO:art_5.2.1:artikel 2.1.48",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 2.1.48 of the Land Development Decree of 28 March 2014 ('decreet betreffende de landinrichting'), not internal to VCRO."
+  },
+  {
+    "candKey": "ref:VCRO:art_5.2.1:artikel 2.1.66",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 2.1.66 of the Land Development Decree of 28 March 2014 ('decreet betreffende de landinrichting'), not internal to VCRO."
+  },
+  {
+    "candKey": "ref:VLG-DAC6:art_32:artikel 322",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Amending clause in VLG-DAC6 art_32 modifying/inserting WIB 92 provisions ('hetzelfde wetboek'), citing artikel 322 inside WIB 92."
+  },
+  {
+    "candKey": "ref:VLG-DAC6:art_32:artikel 341",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Amending clause in VLG-DAC6 art_32 modifying/inserting WIB 92 provisions ('hetzelfde wetboek'), citing artikel 341 inside WIB 92."
+  },
+  {
+    "candKey": "ref:VLG-DAC6:art_32:artikel 316",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Amending clause in VLG-DAC6 art_32 modifying/inserting WIB 92 provisions ('hetzelfde wetboek'), citing artikel 316 inside WIB 92."
+  },
+  {
+    "candKey": "ref:VLG-DAC6:art_32:artikel 337",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Amending clause in VLG-DAC6 art_32 modifying/inserting WIB 92 provisions ('hetzelfde wetboek'), citing artikel 337 inside WIB 92."
+  },
+  {
+    "candKey": "ref:VLG-DAC6:art_34:Art. 333bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Amending clause in VLG-DAC6 art_34 modifying/inserting WIB 92 provisions ('hetzelfde wetboek'), citing Art. 333bis inside WIB 92."
+  },
+  {
+    "candKey": "ref:VLG-DAC6:art_34:artikel 341",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Amending clause in VLG-DAC6 art_34 modifying/inserting WIB 92 provisions ('hetzelfde wetboek'), citing artikel 341 inside WIB 92."
+  },
+  {
+    "candKey": "ref:VLG-DAC6:art_34:artikel 318",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Amending clause in VLG-DAC6 art_34 modifying/inserting WIB 92 provisions ('hetzelfde wetboek'), citing artikel 318 inside WIB 92."
+  },
+  {
+    "candKey": "ref:VLG-DAC6:art_19:artikel 3.19.0.0.2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 3.19.0.0.2 of the Vlaamse Codex Fiscaliteit of 13 Dec 2013, not internal to VLG-DAC6."
+  },
+  {
+    "candKey": "ref:VLG-DAC6:art_30/4:artikel 89",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 89 of the GDPR ('algemene verordening gegevensbescherming'), not internal to VLG-DAC6."
+  },
+  {
+    "candKey": "ref:VLG-DAC6:art_30/5:artikel 3.13.1.1.5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 3.13.1.1.5 of the Vlaamse Codex Fiscaliteit of 13 Dec 2013, not internal to VLG-DAC6."
+  },
+  {
+    "candKey": "ref:VLG-DAC6:art_21:artikel 3.19.0.0.2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 3.19.0.0.2 of the Vlaamse Codex Fiscaliteit of 13 Dec 2013, not internal to VLG-DAC6."
+  },
+  {
+    "candKey": "ref:VCF:art_tabel4:Art. 3.18.0.0.5/1",
+    "verdict": "confirmed_law",
+    "severity": "low",
+    "reason": "VCF concordance table Tabel 4 maps former Art. 68 (games & betting tax) to non-existent Art. 3.18.0.0.5/1 instead of Art. 3.18.0.0.15/1 (the actual Art. 2.12.7.0.1 surcharge provision)."
+  },
+  {
+    "candKey": "ref:DLB:art_64:artikel 134bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 134bis of the New Municipal Act ('Nieuwe Gemeentewet'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_65:artikel 134ter",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 134ter of the New Municipal Act ('Nieuwe Gemeentewet'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_66:artikel 134quater",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 134quater of the New Municipal Act ('Nieuwe Gemeentewet'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_532:artikel 25bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 25bis of the Organic OCMW Act of 8 July 1976, not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_541:artikel 27bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 27bis of the Organic OCMW Act of 8 July 1976, not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_541:artikel 27bis, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 27bis, § 1 of the Organic OCMW Act of 8 July 1976, not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_571:Art. 25/1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Amending clause in DLB Art. 571 inserting Art. 25/1 (citing Arts. 4/7–4/10) into the 7 May 2004 Recognized Religions Decree, not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_571:Artikel 4/7",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Amending clause in DLB Art. 571 inserting Art. 25/1 (citing Arts. 4/7–4/10) into the 7 May 2004 Recognized Religions Decree, not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_577:artikel 243bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Repealing clause in DLB Art. 577 abrogating Arts. 243bis–272 of the 2005 Municipal Decree ('Gemeentedecreet'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_578:artikel 149, § 2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Repealing clause enumerating Art. 149, §§ 2–4 of the OCMW Decree of 19 Dec 2008, not internal DLB Art. 149."
+  },
+  {
+    "candKey": "ref:DLB:art_603:artikel 4.1.1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 4.1.1 of the Energy Decree of 8 May 2009 ('Energiedecreet'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_603:artikel 4.1.6",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 4.1.6 of the Energy Decree of 8 May 2009 ('Energiedecreet'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_604:artikel 4.1.1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 4.1.1 of the Energy Decree of 8 May 2009 ('Energiedecreet'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_604:artikel 4.1.6",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 4.1.6 of the Energy Decree of 8 May 2009 ('Energiedecreet'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_609:artikel 574",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "DLB Art. 574 exists in the enacted 2017 decree as a not-yet-commenced amending provision ('Datum te bepalen door de Vlaamse Regering'), which Vlaamse Codex ArtikelVersies omits until entry into force."
+  },
+  {
+    "candKey": "ref:DLB:art_56:artikel 119bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 119bis of the New Municipal Act ('Nieuwe Gemeentewet'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_79:artikel 27bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 27bis of the Organic OCMW Act of 8 July 1976, not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_531:artikel 25bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 25bis of the Organic OCMW Act of 8 July 1976, not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_422:artikel 4.1.1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 4.1.1 of the Energy Decree of 8 May 2009 ('Energiedecreet'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_396:artikel 4.1.1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 4.1.1 of the Energy Decree of 8 May 2009 ('Energiedecreet'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_396:artikel 1.1.3",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to artikel 1.1.3 of the Energy Decree of 8 May 2009 ('Energiedecreet'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_163:artikel 1.5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 1.5 of the Civil Code ('Burgerlijk Wetboek'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_177:artikel 1.5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 1.5 of the Civil Code ('Burgerlijk Wetboek'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_183:artikel 1.5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 1.5 of the Civil Code ('Burgerlijk Wetboek'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_205:artikel 1.5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 1.5 of the Civil Code ('Burgerlijk Wetboek'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_209:artikel 1.5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 1.5 of the Civil Code ('Burgerlijk Wetboek'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:DLB:art_262:artikel 1.5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External citation to Art. 1.5 of the Civil Code ('Burgerlijk Wetboek'), not internal to DLB."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_4:Art. 16septies",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_4 inserts/amends provisions of the 1997 Nature Decree and VCF, citing Art. 16septies within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_4:artikel 2.7.6.0.5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_4 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.7.6.0.5 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_4:artikel 2.8.6.0.8",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_4 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.8.6.0.8 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_4:artikel 2.9.6.0.7",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_4 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.9.6.0.7 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_4:artikel 16octies, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_4 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 16octies, § 1 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_5:artikel 16septies",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_5 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 16septies within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_6:artikel 16septies",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_6 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 16septies within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_7:artikel 16septies",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_7 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 16septies within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_9:artikel 2.1.6.0.1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_9 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.1.6.0.1 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_10:artikel 2.7.3.2.9",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_10 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.7.3.2.9 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_10:artikel 2.8.6.0.8",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_10 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.8.6.0.8 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_11:artikel 2.7.3.5.2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_11 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.7.3.5.2 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_11:artikel 2.7.4.2.2, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_11 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.7.4.2.2, § 1 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_11:artikel 2.7.6.0.5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_11 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.7.6.0.5 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_14:Art. 2.7.6.0.5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_14 inserts/amends provisions of the 1997 Nature Decree and VCF, citing Art. 2.7.6.0.5 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_15:artikel 2.8.3.0.3, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_15 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.8.3.0.3, § 1 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_15:artikel 2.8.6.0.3, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_15 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.8.6.0.3, § 1 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_15:artikel 2.8.6.0.8",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_15 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.8.6.0.8 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_16:Art. 2.8.6.0.8",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_16 inserts/amends provisions of the 1997 Nature Decree and VCF, citing Art. 2.8.6.0.8 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_16:artikel 3.12.3.0.1, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_16 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 3.12.3.0.1, § 1 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_17:Art. 2.9.6.0.7",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_17 inserts/amends provisions of the 1997 Nature Decree and VCF, citing Art. 2.9.6.0.7 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_17:artikel 3.12.3.0.1, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_17 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 3.12.3.0.1, § 1 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_18:artikel 3.3.1.0.8, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_18 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 3.3.1.0.8, § 1 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_18:artikel 2.7.6.0.5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_18 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.7.6.0.5 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_19:artikel 3.6.0.0.4",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_19 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 3.6.0.0.4 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_19:artikel 2.7.6.0.5, § 2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_19 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.7.6.0.5, § 2 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_20:artikel 3.12.3.0.1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_20 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 3.12.3.0.1 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_20:artikel 2.9.5.0.1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_20 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.9.5.0.1 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_20:artikel 2.9.6.0.4",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_20 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.9.6.0.4 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_20:artikel 2.8.6.0.8",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_20 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.8.6.0.8 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_20:artikel 2.10.3.0.2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_20 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.10.3.0.2 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_20:artikel 2.9.6.0.7",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_20 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.9.6.0.7 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_20:artikel 2.8.6.0.8, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_20 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.8.6.0.8, § 1 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_20:artikel 2.8.6.0.8, § 2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_20 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.8.6.0.8, § 2 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_20:artikel 2.9.6.0.7, § 1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_20 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.9.6.0.7, § 1 within those external codes."
+  },
+  {
+    "candKey": "ref:VLG-NATUUR:art_20:artikel 2.9.6.0.7, § 2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLG-NATUUR (Decree of 30 June 2017) is an amending decree; art_20 inserts/amends provisions of the 1997 Nature Decree and VCF, citing artikel 2.9.6.0.7, § 2 within those external codes."
+  },
+  {
+    "candKey": "ref:WBTW:art_63ter:artikel 105, § 11",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "External reference to Art. 105, § 11 of the Integrated Police Act of 7 Dec 1998, not repealed WBTW Art. 105."
+  },
+  {
+    "candKey": "ref:WBTW:art_68:Wetboek van Koophandel",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active VAT import-presumption rule WBTW Art. 68, § 2 (live Fisconet+) still cites Arts. 1 and 271 of Book II of the Wetboek van Koophandel (repealed 1 Sept 2020 by the Belgian Shipping Code)."
+  },
+  {
+    "candKey": "ref:CBN-avis-cnc-1-6:art_v1:Code  des  Sociétés",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Historical dated CBN/CNC administrative accounting opinion (CBN-avis-cnc-1-6), not an active statute; validly cites the company/accounting code in force at issuance."
+  },
+  {
+    "candKey": "ref:CBN-avis-cnc-1-6:art_v1:arrêté royal du 30 janvier 2001",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Historical dated CBN/CNC administrative accounting opinion (CBN-avis-cnc-1-6), not an active statute; validly cites the company/accounting code in force at issuance."
+  },
+  {
+    "candKey": "ref:CBN-avis-cnc-110-3:art_v1:loi du 17 juillet 1975 relative à la comptabilité",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Historical dated CBN/CNC administrative accounting opinion (CBN-avis-cnc-110-3), not an active statute; validly cites the company/accounting code in force at issuance."
+  },
+  {
+    "candKey": "ref:CBN-avis-cnc-110-5:art_v1:loi du 17 juillet 1975 relative à la comptabilité",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Historical dated CBN/CNC administrative accounting opinion (CBN-avis-cnc-110-5), not an active statute; validly cites the company/accounting code in force at issuance."
+  },
+  {
+    "candKey": "ref:CBN-avis-cnc-117-3:art_v1:Code des sociétés",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Historical dated CBN/CNC administrative accounting opinion (CBN-avis-cnc-117-3), not an active statute; validly cites the company/accounting code in force at issuance."
+  },
+  {
+    "candKey": "ref:WIB92-FISCO:art_v426:Wetboek van vennootschappen",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Italicized Fisconet+ transitional note (Arts. 109–110, L 11 Feb 2019) expressly limited to the period prior to the WVV's entry into force."
+  },
+  {
+    "candKey": "ref:WIB92-FISCO:art_v778:Wetboek van vennootschappen",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "WIB 92 Art. 541 is a historical transitional regime for AJ 2013 special liquidation reserves, legitimately determining 2013 SME status under Art. 15 W.Venn. then in force."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v9:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v9); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v45:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v45); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v57:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v57); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v67:wet van 17 juli 1975 met betrekking tot de boekhouding",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v67); verified against live Fisconet+ WIB92-FISCO that the reference to 'wet van 17 juli 1975 met betrekking tot de boekhouding' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v156:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v156); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v232:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v232); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_64ter:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_64ter); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v239:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v239); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v243:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v243); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v252:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v252); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v255:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v255); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v261:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v261); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v273:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v273); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v277:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v277); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v277:koninklijk besluit van 30 januari 2001 tot uitvoering van het Wetboek van vennoo",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v277); verified against live Fisconet+ WIB92-FISCO that the reference to 'koninklijk besluit van 30 januari 2001 tot uitvoering van het Wetboek van vennoo' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v283:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v283); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v291:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v291); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v304:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v304); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v305:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v305); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v395:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v395); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WIB92-LAWDB:art_v401:Wetboek van vennootschappen",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Stale pre-2019 LawDB snapshot of WIB 92 (art_v401); verified against live Fisconet+ WIB92-FISCO that the reference to 'Wetboek van vennootschappen' was updated to WVV/WER."
+  },
+  {
+    "candKey": "ref:WREG-LAWDB:art_v102:Wetboek van Koophandel",
+    "verdict": "confirmed_law",
+    "severity": "medium",
+    "reason": "Active registration-duty exemption W.Reg. Art. 162, 13° still cites Book II of the Wetboek van Koophandel (repealed 1 Sept 2020 by the Belgian Shipping Code) and former commercial courts."
+  },
+  {
+    "candKey": "biling:BTW-KB1:art_13ter:missingInFr",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "French Art. 13ter (AR 2025-07-08/02) exists verbatim in BTW-KB1.json merged at the end of art_13bis.textFr because Justel FR omitted the separate Art. 13ter HTML anchor."
+  },
+  {
+    "candKey": "biling:BWHI:art_235:missingInNl",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Dutch text of Art. 235 (actually Budget Law 1980080802, mislabeled BWHI) exists merged inside art_234.textNl under a malformed 'Art. .' heading where Justel NL dropped the number 235."
+  },
+  {
+    "candKey": "biling:KB-WVV:art_3:188:numericDivergence",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Both NL ('31,60 euro', '25 euro', '10 eurocent') and FR ('31,60 euros', '25 euros', 'dizaine d'eurocent') state identical amounts; French spells 10 eurocents in words."
+  },
+  {
+    "candKey": "biling:KB-WVV:art_6:9:numericDivergence",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Both NL ('81,70 euro', '10 eurocent') and FR ('81,70 euros', 'dizaine d'eurocent') state identical amounts; French spells 10 eurocents in words."
+  },
+  {
+    "candKey": "biling:WER:art_vii.209:numericDivergence",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Both NL ('40 pct.', '30 pct.', '20 000 euro') and FR ('40 p.c.', '30 p.c.', '20 000 euros') state identical figures; the parser missed French 'p.c.' percentage notation."
+  },
+  {
+    "candKey": "biling:WER:art_ii.1:missingInNl",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Dutch text of WER Art. II.1 exists in WER.json under art_ii because Justel NL split the anchor as 'Art. II . 1.' instead of 'Art. II.1'."
+  },
+  {
+    "candKey": "biling:WER:art_vii.4/5droitfutur:missingInNl",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Both NL (art_vii.4/5toekomstigrecht) and FR (art_vii.4/5droitfutur) future-law articles exist in WER.json; the parser failed to normalize language-specific 'TOEKOMSTIG RECHT'/'DROIT FUTUR' suffixes."
+  },
+  {
+    "candKey": "biling:WER:art_vii.216/77:missingInNl",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Dutch text of WER Art. VII.216/77 ('Het orderbriefje behelst...') exists in WER.json under art_vii because Justel NL truncated the HTML anchor/heading to 'Art. VII .'."
+  },
+  {
+    "candKey": "biling:WER:art_xv.30/3:missingInNl",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Dutch text of WER Art. XV.30/3 (voluntary cybersecurity certification) exists in WER.json under art_xv because Justel NL truncated the HTML anchor/heading to 'Art. XV .'."
+  },
+  {
+    "candKey": "biling:WVV:art_3:6/1:numericDivergence",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Both NL ('25.000.000 euro', '50.000.000 euro', '900.000 euro', '450.000 euro') and FR ('25.000.000 d'euros', '50.000.000 d'euros', '900.000 euros', '450.000 euros') match; the parser missed French 'd'euros'."
+  },
+  {
+    "candKey": "biling:WVV:art_9:14/1:missingInNl",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Dutch text of WVV Art. 9:14/1 (unanimous written VZW decisions) exists in WVV.json under art_9 because Justel NL truncated the HTML anchor/heading to 'Art. 9 .'."
+  },
+  {
+    "candKey": "biling:WBTW:art_7:missingInFr",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "WBTW Art. 7 was repealed effective 01.01.1978; Fisconet+ NL retains a '(Opgeheven)' repealed-stub placeholder whereas Fisconet+ FR omits it."
+  },
+  {
+    "candKey": "biling:WBTW:art_73decies:numericDivergence",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Both active NL and FR texts state 40.000 to 4.000.000 euros; the extra 5.000/500.000 figures in FR come from Fisconet+'s appended 2019 historical version ('Historique des modifications')."
+  },
+  {
+    "candKey": "dup:WER:art_i.8",
+    "verdict": "confirmed_law",
+    "severity": "low",
+    "reason": "Consolidated WER Book I genuinely declares two Art. I.8 entries in both NL and FR as a result of piecemeal Book-addition drafting ('aanbouwwetgeving')."
+  },
+  {
+    "candKey": "dup:WER:art_i.9",
+    "verdict": "confirmed_law",
+    "severity": "low",
+    "reason": "Consolidated WER Book I genuinely declares two Art. I.9 entries in both NL and FR (Book VII definitions and Book VIII Ch. 6 definitions)."
+  },
+  {
+    "candKey": "dup:WER:art_i.20",
+    "verdict": "confirmed_law",
+    "severity": "low",
+    "reason": "Consolidated WER Book I genuinely declares two Art. I.20 entries in both NL and FR (Book XV definitions and repealed Ch. 12)."
+  },
+  {
+    "candKey": "dup:WER:art_n",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Justel uses 'Art. N' as a generic anchor for every annex ('Bijlage') in a code; WER legitimately has multiple annexes."
+  },
+  {
+    "candKey": "dup:WER:art_xv.10/1",
+    "verdict": "confirmed_law",
+    "severity": "low",
+    "reason": "Consolidated WER genuinely contains two Art. XV.10/1 entries in both NL and FR after two 2018 laws (L 15.04.2018 and L 05.09.2018, later repealed in 2023) independently inserted Art. XV.10/1."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_8bis",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_8bis, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_2, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_3",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_3, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_4",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_4, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_5",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_5, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_6",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_6, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_7",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_7, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_8",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_8, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_10",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_10, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_11",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_11, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_12",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_12, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_13",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_13, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_14",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_14, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_15",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_15, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_16",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_16, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_17",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_17, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000016:art_18",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "VLAREM I annex number in Vlaamse Codex collides with main-text art_18, and both main text and annexes were repealed on 23 Feb 2017 ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000252:art_1",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Annex 'Bijlage I' is assigned article number '1.' in Vlaamse Codex, colliding with repealed main-text Art. 1. ('...')."
+  },
+  {
+    "candKey": "dup:VLC-1000388:art_44terdecies",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Both occurrences are repealed '...' placeholder stubs (validStart 20180901) with no operative statutory text."
+  },
+  {
+    "candKey": "dup:VCRO:art_2",
+    "verdict": "refuted_parser",
+    "severity": "low",
+    "reason": "Occurrences 2–4 are multi-part sections of annex 'CONCORDANTIETABEL I' assigned ArtikelNummer '2' by Vlaamse Codex, colliding with main-text Art. 2."
+  },
+  {
+    "candKey": "dup:DLB:art_194/1",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Vlaamse Codex API emits a duplicate empty '...' stub (validStart 20250606) alongside active DLB Art. 194/1 (validStart 20231001); the enacted decree has only one Art. 194/1."
+  },
+  {
+    "candKey": "dup:DLB:art_194/2",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Vlaamse Codex API emits a duplicate empty '...' stub (validStart 20250606) alongside active DLB Art. 194/2 (validStart 20231001); the enacted decree has only one Art. 194/2."
+  },
+  {
+    "candKey": "word:VLC-1000388:art_47decies:De de",
+    "verdict": "confirmed_law",
+    "severity": "low",
+    "reason": "Active Art. 47decies, § 3 of the Subsidized Education Staff Decree (VLC-1000388) contains the enacted typographic doubled word 'De de leerkracht levensbeschouwelijk onderricht'."
+  },
+  {
+    "candKey": "word:WIB92-FISCO:art_v171:van van",
+    "verdict": "confirmed_law",
+    "severity": "low",
+    "reason": "Active WIB 92 Art. 145/1, 4° (live Fisconet+) contains the enacted typographic doubled word 'in de zin van van het Wetboek van vennootschappen en verenigingen'."
+  },
+  {
+    "candKey": "word:WIB92-FISCO:art_v440:de de",
+    "verdict": "confirmed_law",
+    "severity": "low",
+    "reason": "Active WIB 92 Art. 275/8, § 1 (live Fisconet+) contains the enacted typographic doubled word 'waarop de de investering wordt voltooid'."
+  },
+  {
+    "candKey": "word:WIB92-LAWDB:art_v396:de de",
+    "verdict": "db_copy_fault",
+    "severity": "low",
+    "reason": "Doubled word 'dient de de belastingplichtige' occurs only in the outdated WIB92-LAWDB snapshot of Art. 306, § 3; current official Fisconet+ WIB92-FISCO reads 'dient de belastingplichtige'."
+  }
+]

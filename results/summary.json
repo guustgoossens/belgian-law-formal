@@ -1,0 +1,53 @@
+{
+  "kpis": {
+    "normsVerified": 202,
+    "lawdbNormsVerified": 158,
+    "lawdbAtRestSnippets": 28237,
+    "lawdbAtRestSources": 16,
+    "articlesVerified": 11916,
+    "liveArticles": 11802,
+    "repealedArticles": 114,
+    "bilingualArticles": 6383,
+    "refsExtracted": 8078,
+    "refsKernelChecked": 8078,
+    "refsPassed": 7852,
+    "totalFaults": 53,
+    "provedFaults": 53,
+    "highSeverity": 13,
+    "mediumSeverity": 32,
+    "lowSeverity": 8,
+    "bilingualFaults": 9,
+    "dbCopyFaults": 35,
+    "refutedCandidates": 208,
+    "parserFilteredNoise": 4400,
+    "taxAccountingTheorems": 57,
+    "leanModules": 79,
+    "leanTheorems": 148
+  },
+  "severityCounts": {
+    "high": 13,
+    "medium": 32,
+    "low": 8
+  },
+  "familyCounts": {
+    "bilingual": 9,
+    "logic": 6,
+    "reference": 10,
+    "outdated": 21,
+    "numbering": 4,
+    "wording": 3
+  },
+  "kindCounts": {
+    "substantiveReading": 12,
+    "logicCliffEffect": 4,
+    "noSuchPara": 1,
+    "danglingInternalRef": 3,
+    "wordingDefect": 1,
+    "logicCompetenceConflict": 1,
+    "logicContradiction": 1,
+    "staleLegacyCode": 21,
+    "danglingExternalRef": 2,
+    "duplicateDesignation": 4,
+    "repeatedWord": 3
+  }
+}

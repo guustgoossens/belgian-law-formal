@@ -1,0 +1,243 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist";
+@import "@fontsource/instrument-serif";
+
+* {
+	scrollbar-width: thin;
+	scrollbar-color: transparent transparent;
+}
+*:hover,
+*:focus-within {
+	scrollbar-color: color-mix(in srgb, var(--foreground) 18%, transparent)
+		transparent;
+}
+::-webkit-scrollbar {
+	width: 8px;
+	height: 8px;
+}
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+	background: transparent;
+}
+::-webkit-scrollbar-thumb {
+	background-color: transparent;
+	border-radius: 8px;
+	border: 2px solid transparent;
+	background-clip: padding-box;
+}
+*:hover::-webkit-scrollbar-thumb {
+	background-color: color-mix(in srgb, var(--foreground) 18%, transparent);
+}
+*::-webkit-scrollbar-thumb:hover {
+	background-color: color-mix(in srgb, var(--foreground) 32%, transparent);
+}
+
+:root {
+	--background: #fefefe;
+	--foreground: #282828;
+	--card: #fefdfb;
+	--card-foreground: #282828;
+	--popover: #fefdfb;
+	--popover-foreground: #282828;
+	--primary: oklch(0.58 0.04 170);
+	--primary-foreground: oklch(0.979 0.021 166.113);
+	--secondary: #f6f4ef;
+	--secondary-foreground: #282828;
+	--muted: #f6f4ef;
+	--muted-foreground: #747474;
+	--accent: #f6f4ef;
+	--accent-foreground: #282828;
+	--destructive: #d64045;
+	--border: rgb(10 10 10 / 0.08);
+	--input: rgb(10 10 10 / 0.08);
+	--ring: #bcbcbc;
+	--radius: 0.625rem;
+	--sidebar: #fefdfb;
+	--sidebar-foreground: #282828;
+	--sidebar-accent: #f6f4ef;
+	--sidebar-border: rgb(10 10 10 / 0.08);
+	--highlight: oklch(0.92 0.05 170);
+	--warning: #e8871e;
+
+	/* Pacium status-chip palette */
+	--status-red-bg: #feebea;
+	--status-red-fg: #c01c2d;
+	--status-red-dot: #d64045;
+	--status-amber-bg: #fdede0;
+	--status-amber-fg: #985711;
+	--status-amber-dot: #e8871e;
+	--status-info-bg: #d9f4fa;
+	--status-info-fg: #227684;
+	--status-info-dot: #26b2c8;
+	--status-green-bg: #cffae8;
+	--status-green-fg: #267a5f;
+	--status-green-dot: #38b891;
+	--status-teal-bg: #d9f5f0;
+	--status-teal-fg: #2d776d;
+
+	/* Pacium UI ink scale */
+	--ui-1000: #0a0a0a;
+	--ui-800: #424242;
+	--ui-500: #959595;
+	--ui-400: #bcbcbc;
+	--ui-200: #ededed;
+	--ui-75: #faf9f7;
+	--ink-4: rgb(10 10 10 / 0.04);
+	--ink-58: rgb(40 40 40 / 0.58);
+
+	/* Pacium source-kind ramps */
+	--source-regulatory-glyph: #22d3ee;
+	--source-regulatory-bar: #b1effc;
+	--source-regulatory-tint: #ebf9fc;
+	--source-regulatory-tint-border: #b1effc;
+	--source-knowledge-glyph: #14b8a6;
+	--source-knowledge-bar: #b3f2e7;
+	--source-knowledge-tint: #ebf9f7;
+	--source-knowledge-tint-border: #b3f2e7;
+	--source-client-glyph: #713e05;
+	--source-client-bar: #fddcc2;
+	--source-client-tint: #fdf5ef;
+	--source-client-tint-border: #fddcc2;
+	--source-forum-glyph: #c145a0;
+	--source-forum-bar: #f7daec;
+	--source-forum-tint: #fbf3f8;
+	--source-forum-tint-border: #f7daec;
+}
+
+.dark {
+	--background: oklch(0.145 0.005 49);
+	--foreground: oklch(0.92 0.004 49);
+	--card: oklch(0.17 0.005 49);
+	--card-foreground: oklch(0.92 0.004 49);
+	--popover: oklch(0.17 0.005 49);
+	--popover-foreground: oklch(0.92 0.004 49);
+	--primary: oklch(0.62 0.04 170);
+	--primary-foreground: oklch(0.145 0.005 49);
+	--secondary: oklch(0.22 0.005 49);
+	--secondary-foreground: oklch(0.92 0.004 49);
+	--muted: oklch(0.22 0.005 49);
+	--muted-foreground: oklch(0.63 0.01 58);
+	--accent: oklch(0.22 0.005 49);
+	--accent-foreground: oklch(0.92 0.004 49);
+	--destructive: oklch(0.577 0.245 27.325);
+	--border: oklch(0.28 0.005 49);
+	--input: oklch(0.28 0.005 49);
+	--ring: oklch(0.55 0.01 56);
+	--sidebar: oklch(0.16 0.005 49);
+	--sidebar-foreground: oklch(0.92 0.004 49);
+	--sidebar-accent: oklch(0.22 0.005 49);
+	--sidebar-border: oklch(0.28 0.005 49);
+	--highlight: oklch(0.3 0.04 170);
+	--warning: oklch(0.8 0.15 55);
+
+	--status-red-bg: rgb(214 64 69 / 0.14);
+	--status-red-fg: #faa29d;
+	--status-red-dot: #d64045;
+	--status-amber-bg: rgb(232 135 30 / 0.14);
+	--status-amber-fg: #fbc598;
+	--status-amber-dot: #e8871e;
+	--status-info-bg: rgb(38 178 200 / 0.14);
+	--status-info-fg: #68e5fc;
+	--status-info-dot: #26b2c8;
+	--status-green-bg: rgb(56 184 145 / 0.14);
+	--status-green-fg: #48f1be;
+	--status-green-dot: #38b891;
+	--status-teal-bg: rgb(20 184 166 / 0.16);
+	--status-teal-fg: #7de3d3;
+
+	--ui-1000: oklch(0.97 0.004 49);
+	--ui-800: oklch(0.88 0.004 49);
+	--ui-500: oklch(0.6 0.008 58);
+	--ui-400: oklch(0.5 0.008 58);
+	--ui-200: oklch(0.26 0.005 49);
+	--ui-75: oklch(0.19 0.005 49);
+	--ink-4: rgb(255 255 255 / 0.05);
+	--ink-58: rgb(255 255 255 / 0.62);
+
+	--source-regulatory-glyph: #68e5fc;
+	--source-regulatory-bar: rgb(104 229 252 / 0.32);
+	--source-regulatory-tint: rgb(104 229 252 / 0.14);
+	--source-regulatory-tint-border: rgb(104 229 252 / 0.32);
+	--source-knowledge-glyph: #5fe0cd;
+	--source-knowledge-bar: rgb(95 224 205 / 0.32);
+	--source-knowledge-tint: rgb(95 224 205 / 0.14);
+	--source-knowledge-tint-border: rgb(95 224 205 / 0.32);
+	--source-client-glyph: #fbc598;
+	--source-client-bar: rgb(251 197 152 / 0.32);
+	--source-client-tint: rgb(251 197 152 / 0.14);
+	--source-client-tint-border: rgb(251 197 152 / 0.32);
+	--source-forum-glyph: #f0a3d4;
+	--source-forum-bar: rgb(240 163 212 / 0.32);
+	--source-forum-tint: rgb(240 163 212 / 0.14);
+	--source-forum-tint-border: rgb(240 163 212 / 0.32);
+}
+
+@theme inline {
+	--font-sans: "Geist Variable", -apple-system, BlinkMacSystemFont, sans-serif;
+	--font-heading: "Instrument Serif", Georgia, serif;
+
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--color-card: var(--card);
+	--color-card-foreground: var(--card-foreground);
+	--color-popover: var(--popover);
+	--color-popover-foreground: var(--popover-foreground);
+	--color-primary: var(--primary);
+	--color-primary-foreground: var(--primary-foreground);
+	--color-secondary: var(--secondary);
+	--color-secondary-foreground: var(--secondary-foreground);
+	--color-muted: var(--muted);
+	--color-muted-foreground: var(--muted-foreground);
+	--color-accent: var(--accent);
+	--color-accent-foreground: var(--accent-foreground);
+	--color-destructive: var(--destructive);
+	--color-warning: var(--warning);
+	--color-border: var(--border);
+	--color-input: var(--input);
+	--color-ring: var(--ring);
+	--color-sidebar: var(--sidebar);
+	--color-sidebar-foreground: var(--sidebar-foreground);
+	--color-sidebar-accent: var(--sidebar-accent);
+	--color-sidebar-border: var(--sidebar-border);
+	--color-highlight: var(--highlight);
+
+	--color-status-red-bg: var(--status-red-bg);
+	--color-status-red-fg: var(--status-red-fg);
+	--color-status-red-dot: var(--status-red-dot);
+	--color-status-amber-bg: var(--status-amber-bg);
+	--color-status-amber-fg: var(--status-amber-fg);
+	--color-status-amber-dot: var(--status-amber-dot);
+	--color-status-info-bg: var(--status-info-bg);
+	--color-status-info-fg: var(--status-info-fg);
+	--color-status-info-dot: var(--status-info-dot);
+	--color-status-green-bg: var(--status-green-bg);
+	--color-status-green-fg: var(--status-green-fg);
+	--color-status-green-dot: var(--status-green-dot);
+	--color-status-teal-bg: var(--status-teal-bg);
+	--color-status-teal-fg: var(--status-teal-fg);
+
+	--color-ui-1000: var(--ui-1000);
+	--color-ui-800: var(--ui-800);
+	--color-ui-500: var(--ui-500);
+	--color-ui-400: var(--ui-400);
+	--color-ui-200: var(--ui-200);
+	--color-ui-75: var(--ui-75);
+	--color-ink-4: var(--ink-4);
+	--color-ink-58: var(--ink-58);
+
+	--radius-sm: calc(var(--radius) * 0.6);
+	--radius-md: calc(var(--radius) * 0.8);
+	--radius-lg: var(--radius);
+	--radius-xl: calc(var(--radius) * 1.4);
+}
+
+@layer base {
+	body {
+		font-family: var(--font-sans);
+		background-color: var(--background);
+		color: var(--foreground);
+	}
+	svg.tabler-icon {
+		stroke-width: 1.75;
+	}
+}

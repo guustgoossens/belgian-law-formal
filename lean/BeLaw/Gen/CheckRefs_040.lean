@@ -1,0 +1,95 @@
+import BeLaw.Kernel.Refs
+import BeLaw.Gen.Corpus
+
+open BeLaw BeLaw.Refs BeLaw.Gen
+
+namespace BeLaw.Gen.CheckRefs_040
+
+def refs : List CrossRef := [
+  ⟨7977, 155, 280, "art_318", 155, 276, "http://data.europa.eu/eli/celex/32006L0112", "art_314", "artikel 314", false, 0⟩,
+  ⟨7978, 155, 288, "art_326", 155, 363, "http://data.europa.eu/eli/celex/32006L0112", "art_402", "artikel 402", false, 0⟩,
+  ⟨7979, 155, 289, "art_327", 155, 110, "http://data.europa.eu/eli/celex/32006L0112", "art_138", "artikel 138", false, 0⟩,
+  ⟨7980, 155, 289, "art_327", 155, 2, "http://data.europa.eu/eli/celex/32006L0112", "art_2", "artikel 2", false, 0⟩,
+  ⟨7981, 155, 290, "art_328", 155, 289, "http://data.europa.eu/eli/celex/32006L0112", "art_327", "artikel 327", false, 0⟩,
+  ⟨7982, 155, 291, "art_329", 155, 274, "http://data.europa.eu/eli/celex/32006L0112", "art_312", "artikel 312", false, 0⟩,
+  ⟨7983, 155, 291, "art_329", 155, 92, "http://data.europa.eu/eli/celex/32006L0112", "art_93", "artikel 93", false, 0⟩,
+  ⟨7984, 155, 292, "art_330", 155, 289, "http://data.europa.eu/eli/celex/32006L0112", "art_327", "artikel 327", false, 0⟩,
+  ⟨7985, 155, 292, "art_330", 155, 290, "http://data.europa.eu/eli/celex/32006L0112", "art_328", "artikel 328", false, 0⟩,
+  ⟨7986, 155, 292, "art_330", 155, 274, "http://data.europa.eu/eli/celex/32006L0112", "art_312", "artikel 312", false, 0⟩,
+  ⟨7987, 155, 295, "art_333", 155, 296, "http://data.europa.eu/eli/celex/32006L0112", "art_334", "artikel 334", false, 0⟩,
+  ⟨7988, 155, 295, "art_333", 155, 110, "http://data.europa.eu/eli/celex/32006L0112", "art_138", "artikel 138", false, 0⟩,
+  ⟨7989, 155, 296, "art_334", 155, 108, "http://data.europa.eu/eli/celex/32006L0112", "art_136", "artikel 136", false, 0⟩,
+  ⟨7990, 155, 296, "art_334", 155, 252, "http://data.europa.eu/eli/celex/32006L0112", "art_284", "artikel 284", false, 0⟩,
+  ⟨7991, 155, 298, "art_336", 155, 301, "http://data.europa.eu/eli/celex/32006L0112", "art_339", "artikel 339", false, 0⟩,
+  ⟨7992, 155, 298, "art_336", 155, 299, "http://data.europa.eu/eli/celex/32006L0112", "art_337", "artikel 337", false, 0⟩,
+  ⟨7993, 155, 302, "art_340", 155, 192, "http://data.europa.eu/eli/celex/32006L0112", "art_220", "artikel 220", false, 0⟩,
+  ⟨7994, 155, 303, "art_341", 155, 289, "http://data.europa.eu/eli/celex/32006L0112", "art_327", "artikel 327", false, 0⟩,
+  ⟨7995, 155, 307, "art_345", 155, 306, "http://data.europa.eu/eli/celex/32006L0112", "art_344", "artikel 344", false, 0⟩,
+  ⟨7996, 155, 310, "art_348", 155, 308, "http://data.europa.eu/eli/celex/32006L0112", "art_346", "artikel 346", false, 0⟩,
+  ⟨7997, 155, 311, "art_349", 155, 306, "http://data.europa.eu/eli/celex/32006L0112", "art_344", "artikel 344", false, 0⟩,
+  ⟨7998, 155, 311, "art_349", 155, 308, "http://data.europa.eu/eli/celex/32006L0112", "art_346", "artikel 346", false, 0⟩,
+  ⟨7999, 155, 312, "art_350", 155, 309, "http://data.europa.eu/eli/celex/32006L0112", "art_347", "artikel 347", false, 0⟩,
+  ⟨8000, 155, 314, "art_352", 155, 110, "http://data.europa.eu/eli/celex/32006L0112", "art_138", "artikel 138", false, 0⟩,
+  ⟨8001, 155, 315, "art_353", 155, 314, "http://data.europa.eu/eli/celex/32006L0112", "art_352", "artikel 352", false, 0⟩,
+  ⟨8002, 155, 317, "art_355", 155, 308, "http://data.europa.eu/eli/celex/32006L0112", "art_346", "artikel 346", false, 0⟩,
+  ⟨8003, 155, 326, "art_365", 155, 325, "http://data.europa.eu/eli/celex/32006L0112", "art_364", "artikel 364", false, 0⟩,
+  ⟨8004, 155, 329, "art_368", 155, 140, "http://data.europa.eu/eli/celex/32006L0112", "art_168", "artikel 168", false, 0⟩,
+  ⟨8005, 155, 329, "art_368", 155, 1, "http://data.europa.eu/eli/celex/32006L0112", "art_1", "artikel 1", false, 0⟩,
+  ⟨8006, 155, 329, "art_368", 155, 2, "http://data.europa.eu/eli/celex/32006L0112", "art_2", "Artikel 2", false, 0⟩,
+  ⟨8007, 155, 329, "art_368", 155, 4, "http://data.europa.eu/eli/celex/32006L0112", "art_4", "artikel 4", false, 0⟩,
+  ⟨8008, 155, 329, "art_368", 155, 218, "http://data.europa.eu/eli/celex/32006L0112", "art_250", "artikel 250", false, 0⟩,
+  ⟨8009, 155, 333, "art_372", 155, 151, "http://data.europa.eu/eli/celex/32006L0112", "art_179", "artikel 179", false, 0⟩,
+  ⟨8010, 155, 334, "art_373", 155, 28, "http://data.europa.eu/eli/celex/32006L0112", "art_28", "artikel 28", false, 0⟩,
+  ⟨8011, 155, 334, "art_373", 155, 78, "http://data.europa.eu/eli/celex/32006L0112", "art_79", "artikel 79", false, 0⟩,
+  ⟨8012, 155, 335, "art_374", 155, 271, "http://data.europa.eu/eli/celex/32006L0112", "art_309", "artikel 309", false, 0⟩,
+  ⟨8013, 155, 352, "art_391", 155, 339, "http://data.europa.eu/eli/celex/32006L0112", "art_378", "artikel 378", false, 0⟩,
+  ⟨8014, 155, 352, "art_391", 155, 340, "http://data.europa.eu/eli/celex/32006L0112", "art_379", "artikel 379", false, 0⟩,
+  ⟨8015, 155, 354, "art_393", 155, 363, "http://data.europa.eu/eli/celex/32006L0112", "art_402", "artikel 402", false, 0⟩,
+  ⟨8016, 155, 354, "art_393", 155, 92, "http://data.europa.eu/eli/celex/32006L0112", "art_93", "artikel 93", false, 0⟩,
+  ⟨8017, 155, 355, "art_394", 155, 356, "http://data.europa.eu/eli/celex/32006L0112", "art_395", "artikel 395", false, 0⟩,
+  ⟨8018, 155, 361, "art_400", 155, 360, "http://data.europa.eu/eli/celex/32006L0112", "art_399", "artikel 399", false, 0⟩,
+  ⟨8019, 155, 363, "art_402", 155, 92, "http://data.europa.eu/eli/celex/32006L0112", "art_93", "artikel 93", false, 0⟩,
+  ⟨8020, 155, 364, "art_405", 155, 5, "http://data.europa.eu/eli/celex/32006L0112", "art_5", "artikel 5", false, 0⟩,
+  ⟨8021, 155, 365, "art_406", 155, 128, "http://data.europa.eu/eli/celex/32006L0112", "art_156", "artikel 156", false, 0⟩,
+  ⟨8022, 155, 367, "art_408", 155, 365, "http://data.europa.eu/eli/celex/32006L0112", "art_406", "artikel 406", false, 0⟩,
+  ⟨8023, 155, 367, "art_408", 155, 128, "http://data.europa.eu/eli/celex/32006L0112", "art_156", "artikel 156", false, 0⟩,
+  ⟨8024, 155, 367, "art_408", 155, 366, "http://data.europa.eu/eli/celex/32006L0112", "art_407", "artikel 407", false, 0⟩,
+  ⟨8025, 155, 367, "art_408", 155, 118, "http://data.europa.eu/eli/celex/32006L0112", "art_146", "artikel 146", false, 0⟩,
+  ⟨8026, 155, 368, "art_409", 155, 367, "http://data.europa.eu/eli/celex/32006L0112", "art_408", "artikel 408", false, 0⟩,
+  ⟨8027, 155, 368, "art_409", 155, 60, "http://data.europa.eu/eli/celex/32006L0112", "art_61", "artikel 61", false, 0⟩,
+  ⟨8028, 155, 369, "art_410", 155, 70, "http://data.europa.eu/eli/celex/32006L0112", "art_71", "artikel 71", false, 0⟩,
+  ⟨8029, 155, 369, "art_410", 155, 367, "http://data.europa.eu/eli/celex/32006L0112", "art_408", "artikel 408", false, 0⟩,
+  ⟨8030, 155, 371, "art_412", 155, 2, "http://data.europa.eu/eli/celex/32006L0112", "art_2", "artikel 2", false, 0⟩,
+  ⟨8031, 155, 371, "art_412", 155, 43, "http://data.europa.eu/eli/celex/32006L0112", "art_44", "artikel 44", false, 0⟩,
+  ⟨8032, 155, 371, "art_412", 155, 58, "http://data.europa.eu/eli/celex/32006L0112", "art_59", "artikel 59", false, 0⟩,
+  ⟨8033, 155, 371, "art_412", 155, 360, "http://data.europa.eu/eli/celex/32006L0112", "art_399", "artikel 399", false, 0⟩,
+  ⟨8034, 155, 373, "art_414", 155, 13, "http://data.europa.eu/eli/celex/32006L0112", "art_13", "ARTIKEL 13", false, 0⟩,
+  ⟨8035, 155, 373, "art_414", 155, 104, "http://data.europa.eu/eli/celex/32006L0112", "art_132", "artikel 132", false, 0⟩,
+  ⟨8036, 155, 373, "art_414", 155, 57, "http://data.europa.eu/eli/celex/32006L0112", "art_58", "ARTIKEL 58", false, 0⟩,
+  ⟨8037, 155, 373, "art_414", 155, 97, "http://data.europa.eu/eli/celex/32006L0112", "art_98", "ARTIKEL 98", false, 0⟩,
+  ⟨8038, 155, 373, "art_414", 155, 7, "http://data.europa.eu/eli/celex/32006L0112", "art_7", "artikel 7", false, 0⟩,
+  ⟨8039, 155, 373, "art_414", 155, 132, "http://data.europa.eu/eli/celex/32006L0112", "art_160", "ARTIKEL 160", false, 0⟩,
+  ⟨8040, 155, 373, "art_414", 155, 171, "http://data.europa.eu/eli/celex/32006L0112", "art_199", "ARTIKEL 199", false, 0⟩,
+  ⟨8041, 155, 373, "art_414", 155, 257, "http://data.europa.eu/eli/celex/32006L0112", "art_295", "ARTIKEL 295", false, 0⟩,
+  ⟨8042, 155, 373, "art_414", 155, 273, "http://data.europa.eu/eli/celex/32006L0112", "art_311", "ARTIKEL 311", false, 0⟩,
+  ⟨8043, 155, 373, "art_414", 155, 12, "http://data.europa.eu/eli/celex/32006L0112", "art_12", "artikel 12", false, 0⟩,
+  ⟨8044, 155, 373, "art_414", 155, 268, "http://data.europa.eu/eli/celex/32006L0112", "art_306", "artikel 306", false, 0⟩,
+  ⟨8045, 155, 373, "art_414", 155, 2, "http://data.europa.eu/eli/celex/32006L0112", "art_2", "artikel 2", false, 0⟩,
+  ⟨8046, 155, 373, "art_414", 155, 1, "http://data.europa.eu/eli/celex/32006L0112", "art_1", "artikel 1", false, 0⟩,
+  ⟨8047, 155, 373, "art_414", 155, 370, "http://data.europa.eu/eli/celex/32006L0112", "art_411", "artikel 411", false, 0⟩,
+  ⟨8048, 157, 4, "art_v4", 47, 366, "codex-1023499", "art_2.7.6.0.5", "artikel 2.7.6.0.5 van de Vlaamse Codex Fiscaliteit", false, 0⟩,
+  ⟨8049, 157, 4, "art_v4", 47, 367, "codex-1023499", "art_2.8.6.0.8", "artikel 2.8.6.0.8 van de Vlaamse Codex Fiscaliteit", false, 0⟩,
+  ⟨8050, 157, 4, "art_v4", 47, 481, "codex-1023499", "art_2.9.6.0.7", "artikel 2.9.6.0.7 van de Vlaamse Codex Fiscaliteit", false, 0⟩,
+  ⟨8051, 157, 8, "art_2.1.5.0.6", 47, 362, "codex-1023499", "art_2.1.5.0.6", "Artikel 2.1.5.0.6 van de Vlaamse Codex Fiscaliteit", false, 0⟩,
+  ⟨8052, 199, 19, "art_v19", 14, 1275, "2013A11134", "art_xi.165", "artikel XI.165 van het Wetboek van economisch recht", false, 0⟩,
+  ⟨8054, 199, 440, "art_v440", 14, 2304, "2013A11134", "art_xx.84", "artikel XX.84 van het Wetboek van economisch recht", false, 0⟩,
+  ⟨8055, 199, 443, "art_v443", 14, 2211, "2013A11134", "art_xx.45", "artikel XX.45 van het Wetboek van economisch recht", false, 0⟩
+]
+
+theorem verify_faults_040 : batchFaults belgianCorpus 20261210 20281231 refs = [] := by
+  decide +kernel
+
+theorem verify_passes_040 : batchPassCount belgianCorpus 20261210 20281231 refs = 78 := by
+  decide +kernel
+
+end BeLaw.Gen.CheckRefs_040

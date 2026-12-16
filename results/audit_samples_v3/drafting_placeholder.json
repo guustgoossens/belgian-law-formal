@@ -1,0 +1,27 @@
+[
+  {
+    "id": "C-01544",
+    "type": "drafting_placeholder",
+    "family": "wording",
+    "severity": "medium",
+    "numac": "2026005724",
+    "shortCode": "2026005724",
+    "title": "Wet tot hervorming van de personenbelasting",
+    "titleFr": "Loi portant réforme de l'impôt des personnes physiques",
+    "region": "beFed",
+    "area": "tax_finance",
+    "actType": "act",
+    "artId": "art_99",
+    "artLabel": "Art. 99",
+    "rawTrigger": "(datum van deze wet)",
+    "summary": "2026005724 Art. 99 contains unfilled legislative template placeholder '(datum van deze wet)' published verbatim in the official text.",
+    "excerptNl": "\"Het overeenkomstig het eerste en tweede lid vastgestelde bedrag wordt vermenigvuldigd met een factor die door de Koning wordt vastgelegd voor het aanslagjaar 2029, voor het aanslagjaar 2030 en voor het aanslagjaar 2031, rekening houdende enerzijds met de door de Federale Overheidsdienst Financiën geraamde daling uitgedrukt in percenten van het bedrag van de",
+    "excerptFr": "L'article 466 du même Code, modifié en dernier lieu par la loi-programme du 18 juillet 2025, est complété par 3 alinéas, rédigés comme suit :\n\n\"Le montant déterminé conformément aux alinéas 1er et 2, est multiplié par un facteur fixé par le Roi pour l'exercice d'imposition 2029, pour l'exercice d'imposition 2030 et pou",
+    "sourceUrl": "https://www.ejustice.just.fgov.be/eli/wet/2026/07/15/2026005724/justel",
+    "sourceUrlFr": "https://www.ejustice.just.fgov.be/eli/loi/2026/07/15/2026005724/justel",
+    "inLegalizeBe": false,
+    "bothCopiesAgree": true,
+    "authenticity": "co_authentic",
+    "basis": "kernelProved"
+  }
+]

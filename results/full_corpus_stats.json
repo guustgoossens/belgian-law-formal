@@ -1,0 +1,86 @@
+{
+  "asOfDate": "2026-12-16",
+  "elapsedSec": 163.4,
+  "totalActs": 17267,
+  "lawcodexActs": 17286,
+  "legalizeOverlapActs": 16385,
+  "fisconetWbtwArticles": 147,
+  "totalArticles": 342410,
+  "totalBilingualArticles": 335109,
+  "totalRepealedArticles": 17841,
+  "totalFutureArticles": 1170,
+  "refsChecked": 65145,
+  "refsPassed": 60502,
+  "byRegion": {
+    "beFed": 7526,
+    "beVlg": 2838,
+    "beCf": 1685,
+    "beWal": 2209,
+    "beDg": 869,
+    "beBru": 2140
+  },
+  "articlesByRegion": {
+    "beFed": 171629,
+    "beVlg": 68202,
+    "beCf": 32835,
+    "beWal": 30713,
+    "beDg": 15217,
+    "beBru": 23814
+  },
+  "refsByRegion": {
+    "beFed": 36012,
+    "beVlg": 12173,
+    "beCf": 5107,
+    "beWal": 3826,
+    "beDg": 2838,
+    "beBru": 5189
+  },
+  "byType": {
+    "act": 6610,
+    "code": 87,
+    "decree-law": 37,
+    "royal-decree": 179,
+    "decree": 7952,
+    "cooperation-agreement": 612,
+    "ordinance": 1789,
+    "constitution": 1
+  },
+  "articlesByType": {
+    "act": 130825,
+    "code": 31207,
+    "decree-law": 369,
+    "royal-decree": 2148,
+    "decree": 150511,
+    "cooperation-agreement": 6863,
+    "ordinance": 20270,
+    "constitution": 217
+  },
+  "byArea": {
+    "justice_civil_penal": 1859,
+    "company_economy": 2934,
+    "constitutional_admin": 2781,
+    "education_culture": 1341,
+    "tax_finance": 3540,
+    "mobility_infra": 288,
+    "labor_social": 1699,
+    "foreign_defense": 1397,
+    "environment_spatial": 1030,
+    "health_care": 398
+  },
+  "candidateCountsByType": {
+    "ref_to_repealed": 147,
+    "bilingual_date": 953,
+    "abolished_code": 127,
+    "dangling_internal_ref": 1,
+    "bilingual_cited_article": 150,
+    "repeated_word": 94,
+    "bilingual_amount_pct": 49,
+    "duplicate_numbering": 6,
+    "no_such_para": 6,
+    "impossible_date": 8,
+    "bilingual_deadline": 6,
+    "bracket_overlap": 1,
+    "drafting_placeholder": 1
+  },
+  "totalCandidates": 1549
+}

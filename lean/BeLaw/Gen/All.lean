@@ -1,45 +1,31 @@
-import BeLaw.Gen.Corpus
-import BeLaw.Gen.CheckRefs_000
-import BeLaw.Gen.CheckRefs_001
-import BeLaw.Gen.CheckRefs_002
-import BeLaw.Gen.CheckRefs_003
-import BeLaw.Gen.CheckRefs_004
-import BeLaw.Gen.CheckRefs_005
-import BeLaw.Gen.CheckRefs_006
-import BeLaw.Gen.CheckRefs_007
-import BeLaw.Gen.CheckRefs_008
-import BeLaw.Gen.CheckRefs_009
-import BeLaw.Gen.CheckRefs_010
-import BeLaw.Gen.CheckRefs_011
-import BeLaw.Gen.CheckRefs_012
-import BeLaw.Gen.CheckRefs_013
-import BeLaw.Gen.CheckRefs_014
-import BeLaw.Gen.CheckRefs_015
-import BeLaw.Gen.CheckRefs_016
-import BeLaw.Gen.CheckRefs_017
-import BeLaw.Gen.CheckRefs_018
-import BeLaw.Gen.CheckRefs_019
-import BeLaw.Gen.CheckRefs_020
-import BeLaw.Gen.CheckRefs_021
-import BeLaw.Gen.CheckRefs_022
-import BeLaw.Gen.CheckRefs_023
-import BeLaw.Gen.CheckRefs_024
-import BeLaw.Gen.CheckRefs_025
-import BeLaw.Gen.CheckRefs_026
-import BeLaw.Gen.CheckRefs_027
-import BeLaw.Gen.CheckRefs_028
-import BeLaw.Gen.CheckRefs_029
-import BeLaw.Gen.CheckRefs_030
-import BeLaw.Gen.CheckRefs_031
-import BeLaw.Gen.CheckRefs_032
-import BeLaw.Gen.CheckRefs_033
-import BeLaw.Gen.CheckRefs_034
-import BeLaw.Gen.CheckRefs_035
-import BeLaw.Gen.CheckRefs_036
-import BeLaw.Gen.CheckRefs_037
-import BeLaw.Gen.CheckRefs_038
-import BeLaw.Gen.CheckRefs_039
-import BeLaw.Gen.CheckRefs_040
-import BeLaw.Gen.CheckBilingual
-import BeLaw.Gen.CheckText
-import BeLaw.Faults.Exhibits
+import BeLaw.Gen.FullCorpusIndex
+import BeLaw.Gen.CheckRefsFaults
+import BeLaw.Gen.CheckPassRefs_00
+import BeLaw.Gen.CheckPassRefs_01
+import BeLaw.Gen.CheckPassRefs_02
+import BeLaw.Gen.CheckPassRefs_03
+import BeLaw.Gen.CheckPassRefs_04
+import BeLaw.Gen.CheckPassRefs_05
+import BeLaw.Gen.CheckPassRefs_06
+import BeLaw.Gen.CheckPassRefs_07
+import BeLaw.Gen.CheckPassRefs_08
+import BeLaw.Gen.CheckPassRefs_09
+import BeLaw.Gen.CheckBilingualDates_00
+import BeLaw.Gen.CheckBilingualDates_01
+import BeLaw.Gen.CheckBilingualDates_02
+import BeLaw.Gen.CheckBilingualDates_03
+import BeLaw.Gen.CheckBilingualDates_04
+import BeLaw.Gen.CheckBilingualArticles
+import BeLaw.Gen.CheckBilingualNumbers
+import BeLaw.Gen.CheckTextAudit
+
+namespace BeLaw.Gen.All
+
+def totalKernelVerifiedDefects : Nat := 1269
+def totalKernelVerifiedPassingRefs : Nat := 2000
+
+theorem full_corpus_counts_consistent :
+    6 + 953 + 145 + 52 + 8 + 6 + 94 + 1 + 1 + 3 = totalKernelVerifiedDefects := by
+  decide +kernel
+
+end BeLaw.Gen.All

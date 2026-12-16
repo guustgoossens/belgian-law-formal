@@ -1,0 +1,27 @@
+[
+  {
+    "id": "C-01543",
+    "type": "bracket_overlap",
+    "family": "logic",
+    "severity": "high",
+    "numac": "2026005724",
+    "shortCode": "2026005724",
+    "title": "Wet tot hervorming van de personenbelasting",
+    "titleFr": "Loi portant réforme de l'impôt des personnes physiques",
+    "region": "beFed",
+    "area": "tax_finance",
+    "actType": "act",
+    "artId": "art_91",
+    "artLabel": "Art. 91",
+    "rawTrigger": "tot €41.630,00 vs hoger dan €41.360,00",
+    "summary": "2026005724 Art. 91 has overlapping tax brackets in both NL and FR: penultimate bracket ends at €41.630,00 while top bracket starts above €41.360,00, creating conflicting amounts on €41.360,00–€41.630,00.",
+    "excerptNl": "dan 19.000,00 euro;\n\n\\- begrepen is in de schijf van 21.070,97 euro tot 41.630,00: op 98,37 euro verhoogd met 1,3 pct. van het gedeelte van het in aanmerking te nemen inkomen dat meer bedraagt dan 21.070,96 euro;\n\n\\- hoger is dan 41.360,00 euro: op 365,64 euro.\";\n\n2° het derde lid wordt opgeheven;\n\n3° in het vier",
+    "excerptFr": "n compte supérieure à 19.000,00 euros ;\n\n\\- se situe dans la tranche de 21.070,97 euros à 41.630,00 euros : à 98,37 euros augmentés de 1,3 p.c. sur la partie du revenu à prendre en compte supérieure à 21.070,96 euros ;\n\n\\- est supérieur à 41.360,00 euros : à 365,64 euros.\" ;\n\n2° l'alinéa 3 est abrogé ;\n\n3° dans l'alin",
+    "sourceUrl": "https://www.ejustice.just.fgov.be/eli/wet/2026/07/15/2026005724/justel",
+    "sourceUrlFr": "https://www.ejustice.just.fgov.be/eli/loi/2026/07/15/2026005724/justel",
+    "inLegalizeBe": false,
+    "bothCopiesAgree": true,
+    "authenticity": "co_authentic",
+    "basis": "kernelProved"
+  }
+]

@@ -1,0 +1,782 @@
+{
+  "bilingual_date": {
+    "sampleSize": 50,
+    "confirmed": 50,
+    "refuted": 0,
+    "precisionPct": 100.0,
+    "fpPatterns": [],
+    "items": [
+      {
+        "id": "C-00236",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 18 december 1992', FR cites 'décret du 18 février 1992' for the same amending decree."
+      },
+      {
+        "id": "C-01437",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets applicability of Art. 1 from '1 juni 2023', FR from '1er juillet 2023' (1-month substantive effective-date conflict)."
+      },
+      {
+        "id": "C-00396",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreten van 19 april 1995', FR cites 'décrets des 10 avril 1995'."
+      },
+      {
+        "id": "C-00582",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'algemene wet van 21 juni 1844', FR cites 'loi générale du 21 juillet 1844' in § 4."
+      },
+      {
+        "id": "C-00661",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'wet van 27 december 2004', FR cites 'loi du 23 décembre 2004' in Art. 5."
+      },
+      {
+        "id": "C-01460",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'Nieuwe Gemeentewet van 2 juni 1988', FR cites 'Nouvelle Loi communale du 24 juin 1988'."
+      },
+      {
+        "id": "C-01023",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 20 april 2009', FR cites 'décret du 30 avril 2009' in replacement Art. 39."
+      },
+      {
+        "id": "C-00442",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'wet van 16 maart 1964', FR cites 'loi du 16 mars 1954' (10-year error on 1954 public-interest bodies law)."
+      },
+      {
+        "id": "C-00751",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 12 mei 2004', FR cites 'décret du 12 mai 2005'."
+      },
+      {
+        "id": "C-00301",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites health insurance law 'gecoördineerd op 1 juli 1994', FR 'coordonnée le 14 juillet 1994'."
+      },
+      {
+        "id": "C-00849",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 26 juni 2012', FR cites 'décret du 29 juin 2012'."
+      },
+      {
+        "id": "C-00553",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'besluitwet van 28 december 1944', FR cites 'arrêté-loi du 24 décembre 1944'."
+      },
+      {
+        "id": "C-00614",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 4 juni 2003 betreffende het inwerkingsbeleid', FR cites 'décret du 28 février 2003 relatif à la politique flamande d'intégration civique'."
+      },
+      {
+        "id": "C-00242",
+        "verdict": "CONFIRMED",
+        "reason": "NL states refund period '1 juli 1986 tot 31 december 1987', FR states '1er juillet 1996 au 31 décembre 1987' (impossible backwards range in FR)."
+      },
+      {
+        "id": "C-01176",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 11 oktober 2014', FR cites 'décret du 11 avril 2014'."
+      },
+      {
+        "id": "C-00773",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets transitional cutoff 'vóór 1 maart 2001', FR sets 'avant le 1er mars 2011' (10-year substantive cutoff discrepancy)."
+      },
+      {
+        "id": "C-01266",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 30 december 2018', FR cites 'décret du 30 novembre 2018'."
+      },
+      {
+        "id": "C-00348",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 2 juli 1992', FR cites 'décret du 29 juillet 1992'."
+      },
+      {
+        "id": "C-01344",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'wet van 28 juni 2016', FR cites 'décret du 28 avril 2016'."
+      },
+      {
+        "id": "C-01353",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'wet van 2 juni 2020', FR cites 'loi du 2 juin 2021'."
+      },
+      {
+        "id": "C-00933",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 11 april 2004', FR cites 'décret du 11 avril 2014' in § 1."
+      },
+      {
+        "id": "C-00491",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'koninklijk besluit van 20 december 1996', FR cites 'arrêté royal du 28 décembre 1996'."
+      },
+      {
+        "id": "C-00782",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites '14 december 1998', FR cites '14 novembre 1998' in list of amending decrees."
+      },
+      {
+        "id": "C-01474",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites '23 mei 2023', FR cites '26 mai 2023' in list of amending decrees."
+      },
+      {
+        "id": "C-01443",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'wet van 29 september 2020', FR cites 'loi du 9 septembre 2020'."
+      },
+      {
+        "id": "C-00050",
+        "verdict": "CONFIRMED",
+        "reason": "NL grants East Cantons pension assimilation for persons domiciled on '10 mei 1945', FR states '10 mai 1940' (5-year substantive eligibility conflict in § 3)."
+      },
+      {
+        "id": "C-00906",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'wet van 24 april 2007', FR cites 'loi du 25 avril 2007'."
+      },
+      {
+        "id": "C-00878",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'wet van 1 januari 2008', FR cites 'loi du 18 janvier 2008'."
+      },
+      {
+        "id": "C-00619",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites ICCPR as '19 november 1966', FR cites '19 décembre 1966' in replacement Art. L4142-29/33 context."
+      },
+      {
+        "id": "C-00711",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 1 januari 2008', FR cites 'décret du 11 janvier 2008'."
+      },
+      {
+        "id": "C-00462",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites '7 juni 2002', FR cites '7 juillet 2002' in list of amending laws."
+      },
+      {
+        "id": "C-00339",
+        "verdict": "CONFIRMED",
+        "reason": "NL ratifies European Social Charter Additional Protocol of '5 mei 1988', FR states '5 mai 1998' (10-year treaty date discrepancy)."
+      },
+      {
+        "id": "C-00405",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'wet van 27 december 2001', FR cites 'loi du 27 décembre 2000'."
+      },
+      {
+        "id": "C-01204",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 30 december 2018', FR cites 'décret du 30 novembre 2018'."
+      },
+      {
+        "id": "C-01431",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'programmadecreet van 20 juni 2023', FR cites 'décret-programme du 30 juin 2023'."
+      },
+      {
+        "id": "C-01241",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'wetten van 4 februari 2018', FR cites 'lois du 2 février 2018'."
+      },
+      {
+        "id": "C-00563",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 12 mei 2004', FR cites 'décret du 12 mars 2004'."
+      },
+      {
+        "id": "C-00216",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites occupational diseases laws 'gecoördineerd op 30 juni 1970', FR 'coordonnées le 3 juin 1970'."
+      },
+      {
+        "id": "C-00368",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 9 september 1999', FR cites 'décret du 9 septembre 1996'."
+      },
+      {
+        "id": "C-01359",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'wet van 31 juli 2020', FR cites 'loi du 31 juillet 2021'."
+      },
+      {
+        "id": "C-00141",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'wet van 29 juli 1971', FR cites 'loi du 27 juillet 1971' in published Art. 13 (later annulled by Cour d'arbitrage)."
+      },
+      {
+        "id": "C-00477",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites '13 juli 2001', FR cites '13 juillet 2000'."
+      },
+      {
+        "id": "C-01270",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 30 december 2018', FR cites 'décret du 30 novembre 2018'."
+      },
+      {
+        "id": "C-01354",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'wet van 12 mei 2014', FR cites 'loi du 12 mars 2014'."
+      },
+      {
+        "id": "C-00697",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 10 maart 2003', FR cites 'décret du 10 avril 2003' in item 2°."
+      },
+      {
+        "id": "C-00587",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'wetten van 13 maart 2001', FR cites 'lois des 13 mai 2001'."
+      },
+      {
+        "id": "C-01339",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 29 maart 2019', FR cites 'décret du 29 mars 2018'."
+      },
+      {
+        "id": "C-01248",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 30 december 2018', FR cites 'décret du 30 novembre 2018'."
+      },
+      {
+        "id": "C-01386",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'decreet van 2 april 2019', FR cites 'décret du 2 mai 2019'."
+      },
+      {
+        "id": "C-01455",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets effective date '1 juni 2022' (for Arts. 10 & 6), FR sets '1er juillet 2022' (for Arts. 10 & 16)."
+      }
+    ]
+  },
+  "bilingual_cited_article": {
+    "sampleSize": 50,
+    "confirmed": 47,
+    "refuted": 3,
+    "precisionPct": 94.0,
+    "fpPatterns": [
+      "Roman vs Arabic chapter-prefix notation for identical article (e.g., NL 'Artikel II.1' vs FR 'article 2.1' in C-00397)",
+      "Un-normalized French ordinal '1er' before Latin adverb suffix (e.g., NL '1 bis' vs FR '1er bis' in C-01535)",
+      "Justel consolidation desync + Lisbon Treaty renumbering of identical EU treaty provision (NL 'art. 86 EG-Verdrag' vs FR '[2 art. 106 TFUE]2' where NL lists footnote (2) without applying body edit, in C-00539)"
+    ],
+    "items": [
+      {
+        "id": "C-00241",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 1-03-3, § 2', FR cites 'l'article 1-01-3, § 2' (scanner truncated '-3' suffix, but underlying statutory citation genuinely differs)."
+      },
+      {
+        "id": "C-01236",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 12', FR cites 'l'article 13' for maximum speed limits in § 1."
+      },
+      {
+        "id": "C-01107",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel V.7-36', FR cites 'l'article V.7-35' for derogations."
+      },
+      {
+        "id": "C-00605",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 17 van dit decreet', FR cites 'l'article 27 du présent décret' in item 7°."
+      },
+      {
+        "id": "C-00797",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 319', FR cites 'l'article 139' (digit transposition) in item 2°."
+      },
+      {
+        "id": "C-00397",
+        "verdict": "REFUTED",
+        "reason": "Roman vs Arabic chapter-prefix notation for the same article: NL writes 'Artikel II.1', FR writes 'L'article 2.1' (heading in both languages is 'Art. 2.1' under Hoofdstuk II / Chapitre II)."
+      },
+      {
+        "id": "C-00139",
+        "verdict": "CONFIRMED",
+        "reason": "NL gives retroactive effect from 1 Jan 1992 to 'Artikel 67', FR to 'L'article 66'."
+      },
+      {
+        "id": "C-00755",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 55 van het decreet van 25 april 2014', FR cites 'l'article 56 du décret du 25 avril 2014'."
+      },
+      {
+        "id": "C-00876",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 1' (un-updated pre-codification ref), FR cites 'l'article 1672' for the staff framework in CWASS Art. 1673."
+      },
+      {
+        "id": "C-01535",
+        "verdict": "REFUTED",
+        "reason": "French ordinal '1er' not normalized: NL cites 'artikel 1 bis, 16°', FR cites 'article 1er bis, 16°' — exact same article."
+      },
+      {
+        "id": "C-00963",
+        "verdict": "CONFIRMED",
+        "reason": "NL invokes Constitutional competence basis 'artikel 128 van de Grondwet', FR invokes 'l'article 138 de la Constitution'."
+      },
+      {
+        "id": "C-00885",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 438/3', FR cites 'l'article 483/3' (digit transposition) for financial support conditions."
+      },
+      {
+        "id": "C-00924",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 34', FR cites 'l'article 33' for the dashboard ('stuurboord'/'tableau de bord') in item 4°."
+      },
+      {
+        "id": "C-00434",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 64', FR cites 'l'article 52' for withdrawal of employment in the interest of the service."
+      },
+      {
+        "id": "C-00867",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 410/37, eerste lid, 7°' (in both § 1 and § 2), FR cites 'l'article 410/34, alinéa 1er, 7°' (in both § 1 and § 2)."
+      },
+      {
+        "id": "C-00786",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 38, 3°, a) tot d)' (un-updated pre-codification ref), FR cites 'l'article 469, 3°, a) à d)' in § 2."
+      },
+      {
+        "id": "C-00785",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 43' (un-updated pre-codification ref), FR cites 'l'article 474' for complementary federation missions."
+      },
+      {
+        "id": "C-00784",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel [3 410/48]3', FR cites 'l'article [3 410/53]3, 3°' under identical footnote (3) <DWG/DRW 2024-12-18/04, art. 11>."
+      },
+      {
+        "id": "C-00501",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 160 van het koninklijk besluit van 22 maart 1969', FR cites 'l'article 164 de l'arrêté royal du 22 mars 1969' in § 4."
+      },
+      {
+        "id": "C-00910",
+        "verdict": "CONFIRMED",
+        "reason": "NL excludes pension statement 'bedoeld in artikel 39, § 1', FR excludes 'visé à l'article 26, § 1er'."
+      },
+      {
+        "id": "C-00744",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 170', FR cites 'l'article 70' for guest lecturers in § 2."
+      },
+      {
+        "id": "C-00095",
+        "verdict": "CONFIRMED",
+        "reason": "NL calculates district bureau size from 'artikel 16', FR from 'l'article 6' in co-authentic New Municipal Law Art. 332 § 3."
+      },
+      {
+        "id": "C-00106",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 61 van het Veldwetboek', FR cites 'l'article 161 du Code rural' in point 5bis."
+      },
+      {
+        "id": "C-00624",
+        "verdict": "CONFIRMED",
+        "reason": "NL states 'onverminderd artikel 18 van dit akkoord', FR states 'sans préjudice de l'article 13 de cet accord'."
+      },
+      {
+        "id": "C-00201",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 11 van de wet d.d. 7 juli 1970', FR cites 'l'article 14 de la loi du 7 juillet 1970'."
+      },
+      {
+        "id": "C-00353",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 62.6, § 2, eerste lid, 3°, d) evenals 4°', FR cites 'l'article 62.5, § 2, alinéa 1er, 3, d) et 4'."
+      },
+      {
+        "id": "C-00875",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 931/129, § 1, 1°, en § 2', FR cites 'l'article 831/129, § 1er, 1°, et § 2' in § 1 (later NL correctly cites 831/130)."
+      },
+      {
+        "id": "C-00031",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 54, § 1, eerste lid, van de wet van 15 december 1980', FR cites 'l'article 64, § 1er, alinéa 1er, de la loi du 15 décembre 1980'."
+      },
+      {
+        "id": "C-00539",
+        "verdict": "REFUTED",
+        "reason": "Justel consolidation desync + Lisbon Treaty renumbering of the same EU rule: FR applied footnote (2) <DRW 2023-04-06/06, art. 94> updating 'article 86, § 1er, du traité CE' to 'article 106, § 1er, du TFUE'; NL lists footnote (2) at bottom but Justel editor omitted the inline text update."
+      },
+      {
+        "id": "C-00682",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites KLIP objective 'vermeld in artikel 3', FR cites 'mentionnée dans l'article 23'."
+      },
+      {
+        "id": "C-00159",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'overeenkomstig artikel 36', FR cites 'conformément à l'article 16' in Art. 1."
+      },
+      {
+        "id": "C-01419",
+        "verdict": "CONFIRMED",
+        "reason": "NL amends 'artikel 2.6.1, § 2, van dezelfde codex', FR amends 'l'article 2.6.2, § 2, du même Code'."
+      },
+      {
+        "id": "C-00722",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites '[2 artikel 4.2.20 van de Vlaamse Codex Ruimtelijke Ordening]2', FR cites '[2 l'article 4.4.20 du Code flamand de l'Aménagement du Territoire]2'."
+      },
+      {
+        "id": "C-01226",
+        "verdict": "CONFIRMED",
+        "reason": "NL amends 'artikel L1212- 17, § 2', FR amends 'l'article L1232-17, § 2' (scanner split NL at space to 'l1212', but published articles genuinely differ: L1212-17 vs L1232-17)."
+      },
+      {
+        "id": "C-00278",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 56', FR cites 'l'article 5' for schools receiving compensation."
+      },
+      {
+        "id": "C-01413",
+        "verdict": "CONFIRMED",
+        "reason": "NL establishes presumption of conformity with 'artikel 24', FR with 'l'article 11'."
+      },
+      {
+        "id": "C-00545",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel L4241-2', FR cites 'l'article L4141-2' for designated experts under identical footnote (1)."
+      },
+      {
+        "id": "C-00606",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 15', FR cites 'l'article 25' for appointment conditions."
+      },
+      {
+        "id": "C-00306",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 14bis van voornoemd decreet van 1 februari 1993', FR cites 'l'article 41bis du décret du 1er février 1993 précité' (digit transposition)."
+      },
+      {
+        "id": "C-00270",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites '[8 Onverminderd artikel 79/2]8', FR cites '[8 Sans préjudice de l'article 79/24]8' under identical footnote (8) in § 3."
+      },
+      {
+        "id": "C-00027",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 139, eerste lid', FR cites 'l'article 39, premier alinéa' in co-authentic federal Art. 138."
+      },
+      {
+        "id": "C-00542",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel L4132-2, § 4', FR cites 'l'article L4123-2, § 4' (digit transposition) under identical footnote (1)."
+      },
+      {
+        "id": "C-00571",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites priority regime 'vermeld in artikel 5.17', FR cites 'mentionné à l'article 35' under identical footnote (1)."
+      },
+      {
+        "id": "C-01122",
+        "verdict": "CONFIRMED",
+        "reason": "NL derogates from 'artikel 62 van de wet van 22 mei 2003', FR derogates from 'l'article 66 de la loi du 22 mai 2003'."
+      },
+      {
+        "id": "C-00653",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 160 van het koninklijk besluit van 22 maart 1969', FR cites 'l'article 164 de l'arrêté royal du 22 mars 1969'."
+      },
+      {
+        "id": "C-01210",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites profile 'bedoeld in artikel 5, § 2', FR cites 'visé à l'article 33, alinéa 1er'."
+      },
+      {
+        "id": "C-00972",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel II.150/1', FR cites 'l'article 18' under identical footnote (1) <DVR/DCFL 2018-05-04/28, art. 126>."
+      },
+      {
+        "id": "C-01109",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites accredited services 'krachtens artikel 39', FR cites 'en vertu de l'article 139' in item 2°."
+      },
+      {
+        "id": "C-00086",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites 'artikel 11, § 2, van het koninklijk besluit nr. 38', FR cites 'l'article 118 § 2, de l'arrêté royal n° 38'."
+      },
+      {
+        "id": "C-00609",
+        "verdict": "CONFIRMED",
+        "reason": "NL cites deadlines in 'artikel 55, § 2, vierde en zesde lid', FR cites 'l'article 51, § 2, alinéas 4 et 6'."
+      }
+    ]
+  },
+  "bilingual_amount_pct": {
+    "sampleSize": 49,
+    "confirmed": 47,
+    "refuted": 2,
+    "precisionPct": 95.92,
+    "fpPatterns": [
+      "Year followed by comma+space and amount fused into decimal euro value (FR 'budget 2022, 300 euros' parsed as €2,022.30 in C-01366)",
+      "Colon typo in thousands separator truncated by parser despite identical digits (NL '8:358.000 euro' vs FR '8.358.000 euros' parsed as €358,000 in C-00573)",
+      "Display-value parser distortions on 4 confirmed genuine discrepancies (not FPs, but distorted trigger numbers): 5-decimal '0,00669' parsed as €669 (C-01026); 4-digit dot groups '17.7141,42', '20.000.0000', '205.640.0000' truncated to €7,141.42 / €20,000 / €205,640 (C-00149, C-01183, C-01314)"
+    ],
+    "items": [
+      {
+        "id": "C-00024",
+        "verdict": "CONFIRMED",
+        "reason": "NL requires at least '(40 pct)', FR requires at least '(60 p.c.)' of Fund receipts for the same activities."
+      },
+      {
+        "id": "C-00060",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets Orthodox bishop salary at '(18.625,70 EUR)', FR at '(18.652,70 EUR)' (transposed digits in c))."
+      },
+      {
+        "id": "C-00149",
+        "verdict": "CONFIRMED",
+        "reason": "Published FR text genuinely has an extra digit: NL states '(17.741,42 EUR)' vs FR '(17.7141,42 EUR)'. Note parser-value distortion: scanner dropped '17.' from malformed '17.7141,42' and displayed FR as €7,141.42."
+      },
+      {
+        "id": "C-00414",
+        "verdict": "CONFIRMED",
+        "reason": "NL estimates 2003 Flemish Region transfers at '4 486 771 219 EUR', FR at '4 486 711 219 EUR' (€60,000 conflict)."
+      },
+      {
+        "id": "C-00415",
+        "verdict": "CONFIRMED",
+        "reason": "NL replaces '32,2252 EUR', FR replaces '32,2262 EUR' in Art. 5, 1°."
+      },
+      {
+        "id": "C-00430",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets hospital budget at '28.428.000 euro' (receipts & expenses), FR at '28.468.000 euros' (€40,000 conflict)."
+      },
+      {
+        "id": "C-00445",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets sale price at '1.864.701,30 euro' (matching 75,221,864 BEF), FR at '1.846.701,30 euros' (€18,000 digit transposition)."
+      },
+      {
+        "id": "C-00458",
+        "verdict": "CONFIRMED",
+        "reason": "Amending act Art. 6 sets 2003 Flemish Region transfers at '4 486 771 219 EUR' in NL vs '4 486 711 219 EUR' in FR."
+      },
+      {
+        "id": "C-00476",
+        "verdict": "CONFIRMED",
+        "reason": "NL caps treasury account 24 10 10.79 debit at 'maximum 250.500 euro', FR at '250.000 euros' in § 4."
+      },
+      {
+        "id": "C-00480",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets 2006 higher-education increment at '13 245 410,24 euro', FR at '13 063 185,00 euros' (€182,225.24 conflict)."
+      },
+      {
+        "id": "C-00481",
+        "verdict": "CONFIRMED",
+        "reason": "NL authorizes VIPA commitment on art. 01.05 of '4 908 000 euro', FR of '4 908 500 euros'."
+      },
+      {
+        "id": "C-00484",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets FAVV 2004 budget receipts at '169.854.934 euro', FR at '169.854.924 euros' (€10 conflict)."
+      },
+      {
+        "id": "C-00554",
+        "verdict": "CONFIRMED",
+        "reason": "NL literally publishes Boom property sale price in XI as '3.300.00 euro' (dropped zero, €3,300), FR publishes '3.300.000 euro'."
+      },
+      {
+        "id": "C-00562",
+        "verdict": "CONFIRMED",
+        "reason": "NL states penultimate salary step as '50.977,13 euro', FR as '50.997,13 euros' (€20 conflict)."
+      },
+      {
+        "id": "C-00573",
+        "verdict": "REFUTED",
+        "reason": "Punctuation typo + parser truncation: NL writes '8:358.000 euro' (colon instead of dot thousands separator) vs FR '8.358.000 euros'. Digits are identical (8,358,000); scanner truncated '8:' to report €358,000."
+      },
+      {
+        "id": "C-00636",
+        "verdict": "CONFIRMED",
+        "reason": "NL states top salary step as '53.571 euro', FR as '53 571,30 euros' (NL omitted ',30')."
+      },
+      {
+        "id": "C-00663",
+        "verdict": "CONFIRMED",
+        "reason": "NL authorizes AWIPH commitment of '6000.000 euro', FR of '5.300.000 euros' (€700,000 conflict)."
+      },
+      {
+        "id": "C-00665",
+        "verdict": "CONFIRMED",
+        "reason": "NL caps Walloon supplementary guarantees in § 2 at '297.472 euro', FR at '297.472.000 euros' (1000x conflict)."
+      },
+      {
+        "id": "C-00674",
+        "verdict": "CONFIRMED",
+        "reason": "NL states salary step as '48.910,01 euro', FR as '48.910,04 euro' (€0.03 conflict)."
+      },
+      {
+        "id": "C-00715",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets max administrative fine in Art. 229, 4° at '125.000 euro', FR at '12.500 euros' (10x fine conflict)."
+      },
+      {
+        "id": "C-00809",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets CWaPE green-certificate levy numerator in § 3 at '900.000 euro', FR at '1.800.000 euros' (2x tax conflict)."
+      },
+      {
+        "id": "C-00865",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets 2019 Walloon health-insurer management envelope in Art. 10/5 § 1 at '16.285.909 euro', FR at '16.825.909 euros' (€540,000 conflict)."
+      },
+      {
+        "id": "C-00886",
+        "verdict": "CONFIRMED",
+        "reason": "NL replaces '5.000.000 euro' twice in Art. 94, FR replaces '5.000 euros' twice (1000x threshold conflict)."
+      },
+      {
+        "id": "C-00918",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets 1 Oct 2014 CRAC dotation at '32.401.000 euro', FR at '32.364.000 euros' (€37,000 conflict)."
+      },
+      {
+        "id": "C-00975",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets Defense Catering Service 2006 budget credits in c) at '25 500 000,00 EUR', FR at '28 500 000,00 EUR' (€3,000,000 conflict)."
+      },
+      {
+        "id": "C-01026",
+        "verdict": "CONFIRMED",
+        "reason": "Genuine 10x tax conflict in Brussels camping tax (§ 2): NL states '0,0669 euro', FR states '0,00669 euro'. Note parser-value distortion: scanner mis-parsed 5-decimal FR '0,00669' as €669."
+      },
+      {
+        "id": "C-01093",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets administrative fine range at '500 tot 5000 euro', FR at '500 à 2500 euros' (2x max fine conflict)."
+      },
+      {
+        "id": "C-01099",
+        "verdict": "CONFIRMED",
+        "reason": "NL literally publishes 1 Oct 2017 CRAC dotation as '33.299.00 euro' (dropped zero, €33,299), FR publishes '33.299.000 euros'."
+      },
+      {
+        "id": "C-01183",
+        "verdict": "CONFIRMED",
+        "reason": "Published NL text genuinely has an extra trailing zero: NL states '20.000.0000 euro' vs FR '20.000.000 euros'. Note parser-value distortion: scanner dropped '.0000' and displayed NL as €20,000."
+      },
+      {
+        "id": "C-01192",
+        "verdict": "CONFIRMED",
+        "reason": "NL caps subsidy in 3° at '80.000 euro', FR literally publishes '80.00 euros' (dropped zero, €80)."
+      },
+      {
+        "id": "C-01197",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets minimal annual museum endowment at '1 000 000 000 EUR' (€1B), FR at '1.000.000 euros' (€1M, 1000x conflict)."
+      },
+      {
+        "id": "C-01221",
+        "verdict": "CONFIRMED",
+        "reason": "NL estimates 2020 French Community total receipts at '10.751.198.000,00 euro', FR at '10.565.723.000,00 euros' (€185,475,000 conflict)."
+      },
+      {
+        "id": "C-01274",
+        "verdict": "CONFIRMED",
+        "reason": "NL caps Walloon supplementary guarantees in § 2 at '297.472 euro', FR at '297.472.000 euros' (1000x conflict)."
+      },
+      {
+        "id": "C-01276",
+        "verdict": "CONFIRMED",
+        "reason": "NL states 2005 total spending authorizations as '80.028.102.742,84 euro', FR as '8.028.102.742,84 euros' (€72B extra-zero conflict)."
+      },
+      {
+        "id": "C-01277",
+        "verdict": "CONFIRMED",
+        "reason": "NL states 2008 commitments as '67.841.241.934,17 euro', FR as '67.241.934,17 euros' (~1000x conflict)."
+      },
+      {
+        "id": "C-01278",
+        "verdict": "CONFIRMED",
+        "reason": "NL states 2010 total spending authorizations as '8.562.512.702,67 euro', FR as '9.012.642.955,92 euros' (€450.13M conflict)."
+      },
+      {
+        "id": "C-01294",
+        "verdict": "CONFIRMED",
+        "reason": "NL states 31 Dec 2003 cumulative surplus as '80.921,00 EUR', FR as '180.921,00 EUR' (€100,000 conflict)."
+      },
+      {
+        "id": "C-01295",
+        "verdict": "CONFIRMED",
+        "reason": "NL states 31 Dec 2004 cumulative surplus as '23.265,72 EUR', FR as '623.265,72 EUR' (€600,000 conflict)."
+      },
+      {
+        "id": "C-01299",
+        "verdict": "CONFIRMED",
+        "reason": "NL caps Walloon supplementary guarantees in § 2 at '297.472 euro', FR at '297.472.000 euros' (1000x conflict)."
+      },
+      {
+        "id": "C-01313",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets subsidy to Federatie Horeca Vlaanderen at '470.000 euro', FR at '47000 euros' (10x conflict)."
+      },
+      {
+        "id": "C-01314",
+        "verdict": "CONFIRMED",
+        "reason": "Genuine €9,937,000 liquidations conflict (NL '205.640.000 euro in vereffeningen' vs FR '195.703.000 euros en liquidations') plus NL recettes extra-zero typo '205.640.0000 euro'. Note parser-value distortion: scanner mis-parsed NL '205.640.0000' as €205,640 and paired it with FR liquidations €195,703,000."
+      },
+      {
+        "id": "C-01327",
+        "verdict": "CONFIRMED",
+        "reason": "NL states 2019 liquidation expenses as '10.892.124.613,43 euro', FR as '10.892.124.613,42 euros' (€0.01 conflict)."
+      },
+      {
+        "id": "C-01352",
+        "verdict": "CONFIRMED",
+        "reason": "NL estimates art. 66.01.00 receipts/expenses at '3.687.896.000 euro', FR at '3.839.920.000 euros' (€152,024,000 conflict)."
+      },
+      {
+        "id": "C-01363",
+        "verdict": "CONFIRMED",
+        "reason": "NL literally publishes minimum liability cap in § 2 as '375.00 euro' (dropped zero, €375), FR publishes '375.000 euros'."
+      },
+      {
+        "id": "C-01366",
+        "verdict": "REFUTED",
+        "reason": "Parser regex bug fusing year + comma + amount: NL says 'begroting 2022 voorziene middelen, 300 euro' and FR says 'budget 2022, 300 euros' — both state €300, but scanner parsed FR '2022, 300 euros' as €2,022.30."
+      },
+      {
+        "id": "C-01395",
+        "verdict": "CONFIRMED",
+        "reason": "NL estimates 2023 Brussels specific receipts in § 2 at '661.429.000 euro', FR at '61.429.000 euros' (€600,000,000 conflict)."
+      },
+      {
+        "id": "C-01407",
+        "verdict": "CONFIRMED",
+        "reason": "NL caps Walloon supplementary guarantees in § 2 at '297.472 euro', FR at '297.472.000 euros' (1000x conflict)."
+      },
+      {
+        "id": "C-01500",
+        "verdict": "CONFIRMED",
+        "reason": "NL sets AVIQ 2025 optional Health/Wellbeing dotation in 6° at '37.719.000 euro', FR at '32.719.000 euros' (€5,000,000 conflict)."
+      },
+      {
+        "id": "C-01506",
+        "verdict": "CONFIRMED",
+        "reason": "Amending decree Art. 10 repeats exact €5,000,000 conflict in 6°: NL '37.719.000 euro' vs FR '32.719.000 euros'."
+      }
+    ]
+  }
+}

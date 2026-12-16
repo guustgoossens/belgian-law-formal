@@ -1,0 +1,54 @@
+{
+  "dangling_internal_ref": {
+    "total": 1,
+    "sampleSize": 1
+  },
+  "bracket_overlap": {
+    "total": 1,
+    "sampleSize": 1
+  },
+  "drafting_placeholder": {
+    "total": 1,
+    "sampleSize": 1
+  },
+  "duplicate_numbering": {
+    "total": 6,
+    "sampleSize": 6
+  },
+  "no_such_para": {
+    "total": 6,
+    "sampleSize": 6
+  },
+  "bilingual_deadline": {
+    "total": 6,
+    "sampleSize": 6
+  },
+  "impossible_date": {
+    "total": 8,
+    "sampleSize": 8
+  },
+  "bilingual_amount_pct": {
+    "total": 49,
+    "sampleSize": 49
+  },
+  "repeated_word": {
+    "total": 94,
+    "sampleSize": 50
+  },
+  "abolished_code": {
+    "total": 127,
+    "sampleSize": 50
+  },
+  "ref_to_repealed": {
+    "total": 147,
+    "sampleSize": 50
+  },
+  "bilingual_cited_article": {
+    "total": 150,
+    "sampleSize": 50
+  },
+  "bilingual_date": {
+    "total": 953,
+    "sampleSize": 50
+  }
+}

@@ -1,15 +1,25 @@
-import { IconArrowUpRight, IconDatabase, IconLanguage, IconSearch } from "@tabler/icons-react";
+import { IconAlertCircle, IconArrowUpRight, IconSearch } from "@tabler/icons-react";
 import { useMemo, useState } from "react";
-import { JURISDICTION_LABELS, formatNumber } from "../lib/utils";
-import type { InstrumentRow, JurisdictionStat } from "../types";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle, LawDbPill, StatusChip } from "./ui/primitives";
+import { AREA_LABELS, JURISDICTION_LABELS, formatNumber } from "../lib/utils";
+import type { ActTypeStat, AreaStat, CoverageGap, InstrumentRow, JurisdictionStat } from "../types";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle, StatusChip } from "./ui/primitives";
 
 export function JurisdictionCoverage({
 	jurisdictions,
+	actTypes = [],
+	areas = [],
+	coverageGaps = [],
 	instruments,
+	totalActs,
+	totalArticles,
 }: {
 	jurisdictions: JurisdictionStat[];
+	actTypes?: ActTypeStat[];
+	areas?: AreaStat[];
+	coverageGaps?: CoverageGap[];
 	instruments: InstrumentRow[];
+	totalActs: number;
+	totalArticles: number;
 }) {
 	const [search, setSearch] = useState("");
 	const [jFilter, setJFilter] = useState("all");
@@ -29,7 +39,16 @@ export function JurisdictionCoverage({
 
 	return (
 		<div className="space-y-5">
-			{/* Jurisdiction cards */}
+			{/* All 6 Belgian Regions & Communities (Brussels fixed: 2,122 acts!) */}
+			<div>
+				<span className="text-[10px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
+					Full Primary-Law Coverage · {formatNumber(totalActs)} Acts · {formatNumber(totalArticles)} Articles
+				</span>
+				<h2 className="font-heading text-2xl font-semibold tracking-tight text-foreground">
+					Coverage by Belgian Region &amp; Community
+				</h2>
+			</div>
+
 			<div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
 				{jurisdictions.map((j) => {
 					const active = jFilter === j.id;
@@ -41,20 +60,22 @@ export function JurisdictionCoverage({
 							className="text-left cursor-pointer"
 						>
 							<Card
-								className={`h-full transition-colors ${active ? "border-foreground/30 ring-1 ring-ring/40" : "hover:border-foreground/20"}`}
+								className={`h-full transition-colors ${active ? "border-foreground/40 ring-1 ring-ring/40" : "hover:border-foreground/20"}`}
 							>
 								<CardHeader className="pb-2">
 									<div className="flex items-center justify-between gap-2">
 										<StatusChip tone="info" dot={false}>{j.code}</StatusChip>
-										{j.lawdbNorms > 0 && <LawDbPill label={`${j.lawdbNorms} in lawdb`} />}
+										<span className="font-mono text-[10px] text-muted-foreground">
+											{formatNumber(j.refsChecked)} refs
+										</span>
 									</div>
-									<CardTitle className="text-xl mt-1">{j.name}</CardTitle>
-									<CardDescription className="line-clamp-2">{j.desc}</CardDescription>
+									<CardTitle className="text-lg font-semibold mt-1">{j.name}</CardTitle>
+									<CardDescription className="line-clamp-2 text-[11px]">{j.desc}</CardDescription>
 								</CardHeader>
 								<CardContent className="pt-1">
 									<div className="grid grid-cols-3 gap-2 border-t border-border/50 pt-3 text-xs">
 										<div>
-											<div className="text-[10px] text-muted-foreground">Instruments</div>
+											<div className="text-[10px] text-muted-foreground">Acts</div>
 											<div className="font-mono font-semibold text-foreground">{formatNumber(j.norms)}</div>
 										</div>
 										<div>
@@ -62,7 +83,7 @@ export function JurisdictionCoverage({
 											<div className="font-mono font-semibold text-foreground">{formatNumber(j.articles)}</div>
 										</div>
 										<div>
-											<div className="text-[10px] text-muted-foreground">Faults</div>
+											<div className="text-[10px] text-muted-foreground">Defects</div>
 											<div className="font-mono font-semibold text-foreground">{formatNumber(j.faults)}</div>
 										</div>
 									</div>
@@ -73,18 +94,102 @@ export function JurisdictionCoverage({
 				})}
 			</div>
 
-			{/* Complete Instruments Registry */}
+			{/* Act Type & Area of Law Breakdowns */}
+			<div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+				<Card>
+					<CardHeader className="border-b border-border/50 pb-3">
+						<CardTitle className="text-lg font-semibold">By Instrument Type</CardTitle>
+						<CardDescription>LawCodex/be primary legislation + Fisconet+ bilingual WBTW</CardDescription>
+					</CardHeader>
+					<CardContent className="p-0">
+						<table className="w-full text-left border-collapse text-xs">
+							<thead>
+								<tr className="border-b border-border bg-muted/40 text-[10px] uppercase tracking-wider text-muted-foreground">
+									<th className="py-2 pl-4 pr-2">Type</th>
+									<th className="py-2 px-2 text-right">Acts</th>
+									<th className="py-2 pl-2 pr-4 text-right">Articles</th>
+								</tr>
+							</thead>
+							<tbody className="divide-y divide-border/50">
+								{actTypes.map((t) => (
+									<tr key={t.id} className="hover:bg-muted/35">
+										<td className="py-2 pl-4 pr-2 font-medium text-foreground">{t.label}</td>
+										<td className="py-2 px-2 text-right font-mono tabular-nums">{formatNumber(t.acts)}</td>
+										<td className="py-2 pl-2 pr-4 text-right font-mono tabular-nums text-muted-foreground">
+											{formatNumber(t.articles)}
+										</td>
+									</tr>
+								))}
+							</tbody>
+						</table>
+					</CardContent>
+				</Card>
+
+				<Card>
+					<CardHeader className="border-b border-border/50 pb-3">
+						<CardTitle className="text-lg font-semibold">By Area of Law</CardTitle>
+						<CardDescription>All {formatNumber(totalActs)} acts classified across 10 legal domains</CardDescription>
+					</CardHeader>
+					<CardContent className="p-0">
+						<table className="w-full text-left border-collapse text-xs">
+							<thead>
+								<tr className="border-b border-border bg-muted/40 text-[10px] uppercase tracking-wider text-muted-foreground">
+									<th className="py-2 pl-4 pr-2">Area of Law</th>
+									<th className="py-2 px-2 text-right">Acts</th>
+									<th className="py-2 pl-2 pr-4 text-right">Defects</th>
+								</tr>
+							</thead>
+							<tbody className="divide-y divide-border/50">
+								{areas.map((a) => (
+									<tr key={a.id} className="hover:bg-muted/35">
+										<td className="py-2 pl-4 pr-2 font-medium text-foreground">{a.label}</td>
+										<td className="py-2 px-2 text-right font-mono tabular-nums">{formatNumber(a.acts)}</td>
+										<td className="py-2 pl-2 pr-4 text-right font-mono tabular-nums text-muted-foreground">
+											{formatNumber(a.faults)}
+										</td>
+									</tr>
+								))}
+							</tbody>
+						</table>
+					</CardContent>
+				</Card>
+			</div>
+
+			{/* What Is NOT Covered and Why */}
+			{coverageGaps.length > 0 && (
+				<Card>
+					<CardHeader className="border-b border-border/50 pb-3">
+						<CardTitle className="text-lg font-semibold flex items-center gap-2">
+							<IconAlertCircle className="h-4.5 w-4.5 text-[var(--status-amber-fg)]" />
+							What Is Not Covered — and Why
+						</CardTitle>
+						<CardDescription>
+							Explicit scope boundaries so numbers are never overstated as “all of Belgian law.”
+						</CardDescription>
+					</CardHeader>
+					<CardContent className="pt-4 grid grid-cols-1 gap-3 md:grid-cols-2">
+						{coverageGaps.map((g) => (
+							<div key={g.title} className="rounded-lg border border-border bg-background p-3 text-xs space-y-1">
+								<div className="font-semibold text-foreground">{g.title}</div>
+								<p className="text-muted-foreground leading-relaxed">{g.reason}</p>
+							</div>
+						))}
+					</CardContent>
+				</Card>
+			)}
+
+			{/* Top Defect-Bearing Instruments Table */}
 			<Card>
 				<CardHeader className="border-b border-border/50 pb-4 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
 					<div>
 						<span className="text-[10px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
-							Corpus Inventory · Broad Belgian Law + Live Pacium LawDB
+							Acts With Confirmed Headline Defects
 						</span>
-						<CardTitle className="text-2xl">
-							All {instruments.length} Formally Indexed Legal Instruments
+						<CardTitle className="text-xl font-semibold">
+							Top {instruments.length} Defect-Bearing Instruments
 						</CardTitle>
 						<CardDescription>
-							Click a jurisdiction card above or filter below to inspect articles, NL/FR parity coverage, and verified fault counts per code.
+							Click a region card above or search by NUMAC/title to inspect instruments with confirmed headline defects.
 						</CardDescription>
 					</div>
 					<div className="relative w-full sm:w-64">
@@ -93,67 +198,42 @@ export function JurisdictionCoverage({
 							type="text"
 							value={search}
 							onChange={(e) => setSearch(e.target.value)}
-							placeholder="Filter instruments..."
+							placeholder="Filter by NUMAC or title..."
 							className="h-8 w-full rounded-md border border-border bg-background pl-8 pr-3 text-xs focus:border-ring focus:outline-none"
 						/>
 					</div>
 				</CardHeader>
 				<CardContent className="p-0">
-					<div className="max-h-[480px] overflow-auto">
+					<div className="max-h-[420px] overflow-auto">
 						<table className="w-full text-left border-collapse">
 							<thead className="sticky top-0 bg-card z-10">
 								<tr className="border-b border-border bg-muted/40 text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
-									<th className="py-2.5 pl-5 pr-3">Code &amp; Instrument</th>
-									<th className="py-2.5 px-3">Jurisdiction</th>
-									<th className="py-2.5 px-3 text-right">Articles</th>
-									<th className="py-2.5 px-3 text-right">NL+FR</th>
-									<th className="py-2.5 px-3 text-right">Refs</th>
-									<th className="py-2.5 px-3 text-right">Faults</th>
-									<th className="py-2.5 pl-3 pr-5 text-right">Portal</th>
+									<th className="py-2.5 pl-5 pr-3">NUMAC &amp; Title</th>
+									<th className="py-2.5 px-3">Region</th>
+									<th className="py-2.5 px-3">Area</th>
+									<th className="py-2.5 px-3 text-right">Defects</th>
+									<th className="py-2.5 pl-3 pr-5 text-right">ELI</th>
 								</tr>
 							</thead>
 							<tbody className="divide-y divide-border/50 text-xs">
 								{filtered.slice(0, 120).map((r) => (
 									<tr key={`${r.shortCode}-${r.normKey}`} className="hover:bg-muted/45">
-										<td className="py-2.5 pl-5 pr-3">
-											<div className="flex items-center gap-1.5 flex-wrap">
-												<span className="font-semibold text-foreground">{r.shortCode}</span>
-												{r.inLawDb && <LawDbPill label="lawdb" />}
-												{r.origin === "justel" && (
-													<span className="inline-flex items-center gap-0.5 rounded bg-muted px-1.5 py-0.5 text-[9px] text-muted-foreground">
-														<IconLanguage className="h-2.5 w-2.5" /> Justel
-													</span>
-												)}
-												{r.origin === "vlaamseCodex" && (
-													<span className="inline-flex items-center gap-0.5 rounded bg-muted px-1.5 py-0.5 text-[9px] text-muted-foreground">
-														<IconDatabase className="h-2.5 w-2.5" /> Vlaamse Codex
-													</span>
-												)}
-											</div>
-											<div className="truncate max-w-[360px] text-[11px] text-muted-foreground">
-												{r.title}
-											</div>
+										<td className="py-2 pl-5 pr-3">
+											<div className="font-mono text-[11px] font-semibold text-foreground">{r.shortCode}</div>
+											<div className="truncate max-w-[360px] text-[11px] text-muted-foreground">{r.title}</div>
 										</td>
-										<td className="py-2.5 px-3 text-[11px] text-muted-foreground whitespace-nowrap">
+										<td className="py-2 px-3 text-[11px] text-muted-foreground whitespace-nowrap">
 											{JURISDICTION_LABELS[r.jurisdiction] ?? r.jurisdiction}
 										</td>
-										<td className="py-2.5 px-3 text-right font-mono tabular-nums">{formatNumber(r.articles)}</td>
-										<td className="py-2.5 px-3 text-right font-mono tabular-nums text-muted-foreground">
-											{r.bilingualArticles > 0 ? formatNumber(r.bilingualArticles) : "—"}
+										<td className="py-2 px-3 text-[11px] text-muted-foreground whitespace-nowrap">
+											{r.area ? (AREA_LABELS[r.area] ?? r.area) : "—"}
 										</td>
-										<td className="py-2.5 px-3 text-right font-mono tabular-nums text-muted-foreground">
-											{r.refsChecked > 0 ? formatNumber(r.refsChecked) : "—"}
+										<td className="py-2 px-3 text-right font-mono tabular-nums">
+											<StatusChip tone={r.faults >= 10 ? "red" : "amber"} dot={false}>
+												{r.faults}
+											</StatusChip>
 										</td>
-										<td className="py-2.5 px-3 text-right font-mono tabular-nums">
-											{r.faults > 0 ? (
-												<StatusChip tone={r.faults >= 20 ? "red" : "amber"} dot={false}>
-													{r.faults}
-												</StatusChip>
-											) : (
-												<span className="text-muted-foreground">0</span>
-											)}
-										</td>
-										<td className="py-2.5 pl-3 pr-5 text-right whitespace-nowrap">
+										<td className="py-2 pl-3 pr-5 text-right whitespace-nowrap">
 											{r.sourceUrl ? (
 												<a
 													href={r.sourceUrl}

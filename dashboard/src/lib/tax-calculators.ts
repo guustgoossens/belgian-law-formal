@@ -1,10 +1,10 @@
 /**
  * Exact TypeScript mirrors of our kernel-verified Lean 4.36.0 models:
- *   - BeLaw.Tax.VenB (WIB 92 Art. 215, 66, 202-207)
- *   - BeLaw.Tax.PB (WIB 92 Art. 130-134, AJ 2026)
- *   - BeLaw.Tax.BTW (WBTW + EU VAT Dir 2006/112/EC)
+ *   - BeLaw.Tax.VenB (WIB 92 Art. 215 — UPDATED to €51,000 for 2026 income / AJ 2027 per Act of 15 July 2026 `2026005724`)
+ *   - BeLaw.Tax.Reform2026Overlap (`2026005724` Art. 91 BSSZ €41,360–€41,630 enacted bracket overlap)
+ *   - BeLaw.Tax.PB (WIB 92 Art. 130–134, AJ 2026)
  *   - BeLaw.Tax.Regional (VCF Flanders vs Wallonia vs Brussels)
- *   - BeLaw.Accounting.DoubleEntry (WVV Art. 1:24-1:25, 5:142-5:143, MAR/PCMN)
+ *   - BeLaw.Accounting.DoubleEntry (WVV Art. 1:24–1:25, 5:142–5:143, MAR/PCMN)
  */
 
 interface Bracket {
@@ -23,7 +23,10 @@ function computeBracketTaxEur(brackets: Bracket[], base: number): number {
 	return Math.floor(scaled / 10000);
 }
 
-// 1. VenB (BeLaw.Tax.VenB)
+// 1. VenB (BeLaw.Tax.VenB — AJ 2027 / 2026 income threshold: €51,000)
+export const VENB_DIRECTOR_MIN_2026 = 51_000;
+export const VENB_DIRECTOR_MIN_2025 = 45_000;
+
 export interface VenBInput {
 	taxableProfit: number;
 	isKmo: boolean;
@@ -43,13 +46,17 @@ export function qualifiesKmoRate(c: VenBInput): { eligible: boolean; reason: str
 	if (!c.isKmo) return { eligible: false, reason: "Exceeds Art. 1:24 WVV small-company criteria" };
 	if (c.isFinancialCompany) return { eligible: false, reason: "Excluded: Financial company (Art. 215, lid 3, 1°)" };
 	if (c.isCorporateSubsidiary50Pct) return { eligible: false, reason: "Excluded: ≥50% shares held by companies (Art. 215, lid 3, 2°)" };
-	if (!c.isStarter4Yr && c.directorRemun < 45_000 && c.directorRemun < c.taxableProfit) {
+	if (!c.isStarter4Yr && c.directorRemun < VENB_DIRECTOR_MIN_2026 && c.directorRemun < c.taxableProfit) {
 		return {
 			eligible: false,
-			reason: "Excluded: Director remuneration < €45,000 and < taxable profit (Art. 215, lid 3, 4°)",
+			reason:
+				"Excluded: Director pay < €51,000 (AJ 2027 indexed threshold, Act 15 Jul 2026 2026005724 Art. 80 & 88; previously €45,000 in AJ 2026) and < taxable profit",
 		};
 	}
-	return { eligible: true, reason: "Qualifies for Art. 215, lid 2 KMO reduced 20% bracket up to €100,000" };
+	return {
+		eligible: true,
+		reason: "Qualifies for Art. 215, lid 2 KMO reduced 20% bracket up to €100,000 (AJ 2027 / 2026 income)",
+	};
 }
 
 export function computeVenB(c: VenBInput) {
@@ -68,6 +75,24 @@ export function computeCarDeductibility(co2: number, fuelCoeff: number, year: nu
 	const cap =
 		year <= 2024 ? 10000 : year === 2025 ? 7500 : year === 2026 ? 5000 : year === 2027 ? 2500 : 0;
 	return Math.min(base, cap) / 100;
+}
+
+// 1b. Act of 15 July 2026 (`2026005724`, Art. 91) BSSZ Bracket Overlap Mirror
+export function computeBssz2026Overlap(incomeEur: number) {
+	const cents = Math.round(incomeEur * 100);
+	const inBranch2 = cents >= 2_107_097 && cents <= 4_163_000;
+	const inBranch3 = cents > 4_136_000;
+	const branch2Cents = cents >= 2_107_097 ? 9837 + Math.floor(((cents - 2_107_096) * 13 + 500) / 1000) : 0;
+	const branch3Cents = 36564;
+	const overlap = inBranch2 && inBranch3;
+	return {
+		inBranch2,
+		inBranch3,
+		overlap,
+		branch2Eur: branch2Cents / 100,
+		branch3Eur: branch3Cents / 100,
+		conflictDeltaEur: overlap ? Math.abs(branch3Cents - branch2Cents) / 100 : 0,
+	};
 }
 
 // 2. Personenbelasting (BeLaw.Tax.PB — AJ 2026)
@@ -95,11 +120,11 @@ export function computePB(income: number, children: number, municipalPct: number
 
 // 3. Regional Registration & Inheritance (BeLaw.Tax.Regional)
 export function computeRegionalHomeDuty(price: number) {
-	const flanders = Math.floor((price * 200) / 10000); // 2% (2025 VCF reform)
-	const wallonia = Math.floor((price * 300) / 10000); // 3% (2025 reform)
+	const flanders = Math.floor((price * 200) / 10000);
+	const wallonia = Math.floor((price * 300) / 10000);
 	const brusselsEligible = price <= 600_000;
 	const brusselsBase = brusselsEligible ? Math.max(0, price - 200_000) : price;
-	const brussels = Math.floor((brusselsBase * 1250) / 10000); // 12.5% with €200k abattement <= €600k
+	const brussels = Math.floor((brusselsBase * 1250) / 10000);
 	return { flanders, wallonia, brussels, brusselsEligible };
 }
 

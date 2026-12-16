@@ -16,7 +16,7 @@ import { MethodologyAudit } from "./components/methodology-audit";
 import { TaxAccountingLab } from "./components/tax-accounting-lab";
 import { Wordmark } from "./components/wordmark";
 import rawData from "./data/dashboard-data.json";
-import { cn, springs } from "./lib/utils";
+import { cn, formatNumber, springs } from "./lib/utils";
 import type { DashboardData } from "./types";
 
 const data = rawData as unknown as DashboardData;
@@ -28,7 +28,7 @@ const VIEWS: Array<{ id: View; label: string; icon: ReactNode }> = [
 	{ id: "lab", label: "Tax proofs", icon: <IconCalculator className="h-3.5 w-3.5" /> },
 	{ id: "linter", label: "Bill linter", icon: <IconFileDiff className="h-3.5 w-3.5" /> },
 	{ id: "corpus", label: "Corpus", icon: <IconBook2 className="h-3.5 w-3.5" /> },
-	{ id: "audit", label: "LawDB audit", icon: <IconShieldCheck className="h-3.5 w-3.5" /> },
+	{ id: "audit", label: "Precision & Audit", icon: <IconShieldCheck className="h-3.5 w-3.5" /> },
 ];
 
 function initialView(): View {
@@ -50,13 +50,19 @@ export function App() {
 		history.replaceState(null, "", view === "defects" ? " " : `#${view}`);
 	}, [view]);
 
+	const asOfLabel = new Date(data.asOfDate).toLocaleDateString("en-GB", {
+		day: "numeric",
+		month: "short",
+		year: "numeric",
+	});
+
 	return (
 		<div className="flex h-dvh flex-col overflow-hidden bg-background text-foreground">
 			<header className="flex h-12 shrink-0 items-center gap-4 border-b border-border bg-card px-4">
 				<div className="flex items-center gap-2.5">
 					<Wordmark className="h-[15px] text-foreground" />
 					<span className="text-border">/</span>
-					<span className="hidden text-xs text-muted-foreground sm:inline">Belgian law in Lean</span>
+					<span className="hidden text-xs text-muted-foreground sm:inline">Belgian law in Lean 4</span>
 				</div>
 
 				<nav className="mx-auto flex items-center gap-0.5 overflow-x-auto">
@@ -67,7 +73,7 @@ export function App() {
 							onClick={() => setView(v.id)}
 							className={cn(
 								"relative flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs whitespace-nowrap transition-colors cursor-pointer",
-								view === v.id ? "text-foreground" : "text-muted-foreground hover:text-foreground",
+								view === v.id ? "text-foreground font-medium" : "text-muted-foreground hover:text-foreground",
 							)}
 						>
 							{view === v.id && (
@@ -87,7 +93,7 @@ export function App() {
 
 				<div className="flex items-center gap-2">
 					<span className="hidden font-mono text-[10px] text-muted-foreground lg:inline">
-						Lean {data.leanToolchain?.replace(/^.*v/, "") || "4.36.0"} · {data.asOfDate}
+						{formatNumber(data.kpis.normsVerified)} acts · Lean {data.leanToolchain?.replace(/^.*v/, "") || "4.36.0"}
 					</span>
 					<button
 						type="button"
@@ -102,23 +108,22 @@ export function App() {
 
 			<main className="min-h-0 flex-1">
 				{view === "defects" ? (
-					<DefectBoard
-						faults={data.faults}
-						stats={{
-							laws: data.kpis.normsVerified,
-							articles: data.kpis.articlesVerified,
-							refs: data.kpis.refsKernelChecked,
-							rejected: data.kpis.refutedCandidates,
-							asOf: new Date(data.asOfDate).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }),
-						}}
-					/>
+					<DefectBoard faults={data.faults} kpis={data.kpis} asOf={asOfLabel} />
 				) : (
 					<div className="h-full overflow-y-auto">
 						<div className="mx-auto max-w-6xl px-5 py-6">
 							{view === "lab" && <TaxAccountingLab modules={data.formalModules} />}
 							{view === "linter" && <BillLinter targets={data.billLinterTargets} />}
 							{view === "corpus" && (
-								<JurisdictionCoverage jurisdictions={data.jurisdictions} instruments={data.instruments} />
+								<JurisdictionCoverage
+									jurisdictions={data.jurisdictions}
+									actTypes={data.actTypes}
+									areas={data.areas}
+									coverageGaps={data.coverageGaps}
+									instruments={data.instruments}
+									totalActs={data.kpis.normsVerified}
+									totalArticles={data.kpis.articlesVerified}
+								/>
 							)}
 							{view === "audit" && <MethodologyAudit data={data} />}
 						</div>

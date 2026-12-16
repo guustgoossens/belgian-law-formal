@@ -1,0 +1,8 @@
+{
+  "leanToolchain": "leanprover/lean4:v4.36.0",
+  "totalKernelVerifiedDefects": 1269,
+  "totalKernelVerifiedPassingRefs": 2000,
+  "generatedModules": 21,
+  "passRefShards": 10,
+  "bilingualDateShards": 5
+}

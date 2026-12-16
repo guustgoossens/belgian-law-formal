@@ -4,10 +4,13 @@ lean/.lake/
 # Dashboard dependencies & build output
 dashboard/node_modules/
 dashboard/dist/
+dashboard/tsconfig.tsbuildinfo
 
 # Cached raw scraped corpora (reproducible via tools/fetch_*.py)
 data/raw/
 data/lawdb/
+results/full_candidates.json
+results/audit_samples/
 
 # Python & OS clutter
 __pycache__/

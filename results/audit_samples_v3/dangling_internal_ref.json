@@ -1,0 +1,31 @@
+[
+  {
+    "id": "C-00010",
+    "type": "dangling_internal_ref",
+    "family": "reference",
+    "severity": "medium",
+    "numac": "1927030201",
+    "shortCode": "WETBOEK-DIVERSE-RE",
+    "title": "Wetboek diverse rechten en taksen - Eertijds : Wetboek der met het zegel gelijkgestelde taksen <Opschrift Vervangen bij W 2006-12-19/33 , art. 2)",
+    "titleFr": "Codes des droits et taxes divers - Anciennement : Code des taxes assimilées au timbre (Intitulé remplacé par L 2006-12-19/33 , art. 2)",
+    "region": "beFed",
+    "area": "tax_finance",
+    "actType": "code",
+    "artId": "art_23.4",
+    "artLabel": "Art. 23.4",
+    "targetCode": "WETBOEK-DIVERSE-RE",
+    "targetArtId": "art_232",
+    "targetPara": 0,
+    "targetMaxPara": 0,
+    "rawTrigger": "artikel 232 / l'article 232",
+    "summary": "WETBOEK-DIVERSE-RE Art. 23.4 explicitly cites non-existent Art. 232 of the same act in both NL & FR.",
+    "excerptNl": "De wettelijke hypotheek neemt rang te rekenen vanaf de dag van de inschrijving die genomen wordt krachtens het dwangschrift dat is opgesteld, geviseerd en uitvoerbaar verklaard overeenkomstig artikel 232 van dit Wetboek.",
+    "excerptFr": "L'hypothèque légale prend rang à compter du jour de l'inscription qui en est faite en vertu de la contrainte décernée, visée et déclarée exécutoire conformément à l'article 232 du présent Code.",
+    "sourceUrl": "https://www.ejustice.just.fgov.be/eli/wet/1927/03/02/1927030201/justel",
+    "sourceUrlFr": "https://www.ejustice.just.fgov.be/eli/loi/1927/03/02/1927030201/justel",
+    "inLegalizeBe": true,
+    "bothCopiesAgree": true,
+    "authenticity": "co_authentic",
+    "basis": "kernelProved"
+  }
+]

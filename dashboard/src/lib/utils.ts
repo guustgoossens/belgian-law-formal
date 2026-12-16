@@ -15,11 +15,12 @@ export function formatNumber(n: number): string {
 	return new Intl.NumberFormat("en-US").format(n);
 }
 
-export function formatEur(n: number): string {
+export function formatEur(n: number, decimals = 0): string {
 	return new Intl.NumberFormat("nl-BE", {
 		style: "currency",
 		currency: "EUR",
-		maximumFractionDigits: 0,
+		minimumFractionDigits: decimals,
+		maximumFractionDigits: decimals,
 	}).format(n);
 }
 
@@ -33,15 +34,15 @@ export const FAMILY_META: Record<
 		chipBg: "var(--status-red-bg)",
 		chipFg: "var(--status-red-fg)",
 		dot: "var(--status-red-dot)",
-		description: "Internal or external statutory citation pointing to a non-existent provision.",
+		description: "Dangling internal article citation or non-existent § paragraph in both NL & FR.",
 	},
 	numbering: {
-		label: "Numbering Defect",
+		label: "Duplicate Numbering",
 		color: "#e8871e",
 		chipBg: "var(--status-amber-bg)",
 		chipFg: "var(--status-amber-fg)",
 		dot: "var(--status-amber-dot)",
-		description: "Duplicate article designation declared multiple times in the same consolidated code.",
+		description: "Two distinct live articles declared consecutively under the same number in NL & FR.",
 	},
 	outdated: {
 		label: "Abolished Code",
@@ -49,31 +50,31 @@ export const FAMILY_META: Record<
 		chipBg: "var(--source-forum-tint)",
 		chipFg: "var(--source-forum-glyph)",
 		dot: "#c145a0",
-		description: "Live statute still citing abolished W.Venn. (1999), Wet Boekhouding 1975, or Handelswetboek.",
+		description: "Citations of abolished codes (excluded from headline at 88.0% precision).",
 	},
 	bilingual: {
-		label: "NL/FR Parity Drift",
+		label: "NL/FR Divergence",
 		color: "#26b2c8",
 		chipBg: "var(--status-info-bg)",
 		chipFg: "var(--status-info-fg)",
 		dot: "var(--status-info-dot)",
-		description: "Co-authentic Dutch & French federal texts disagree on article presence or numeric figures.",
+		description: "Dutch & French texts disagree on dates, cited articles, amounts, percentages, or deadlines.",
 	},
 	temporal: {
-		label: "Temporal / Sunset",
+		label: "Impossible Date",
 		color: "#14b8a6",
 		chipBg: "var(--status-teal-bg)",
 		chipFg: "var(--status-teal-fg)",
 		dot: "#14b8a6",
-		description: "Live reference targeting a provision scheduled to expire or break in 2027–2028.",
+		description: "Non-existent Gregorian calendar date published verbatim (e.g. 00 Dec 2016, 31 Sept 2021).",
 	},
 	wording: {
-		label: "Wording Typo",
+		label: "Wording / Placeholder",
 		color: "#747474",
 		chipBg: "var(--muted)",
 		chipFg: "var(--muted-foreground)",
 		dot: "#959595",
-		description: "Doubled consecutive words ('de de', 'het het') in official statutory text.",
+		description: "Doubled consecutive French word verified in both copies, or unfilled legislative placeholder.",
 	},
 	logic: {
 		label: "Formal Logic Fault",
@@ -81,15 +82,45 @@ export const FAMILY_META: Record<
 		chipBg: "var(--status-green-bg)",
 		chipFg: "var(--status-green-fg)",
 		dot: "var(--status-green-dot)",
-		description: "Constructive Lean 4 counterexample: statutory tax cliffs (>100% EMTR) & circular ref cycles.",
+		description: "Constructive Lean 4 proof: overlapping enacted tax brackets & >100% EMTR statutory cliffs.",
 	},
 };
 
 export const JURISDICTION_LABELS: Record<string, string> = {
-	beFed: "BE Federal",
-	beVlg: "BE-VLG Flanders",
-	beWal: "BE-WAL Wallonia",
-	beBru: "BE-BRU Brussels",
+	beFed: "Federal",
+	beVlg: "Flanders",
+	beWal: "Wallonia",
+	beBru: "Brussels",
+	beCf: "French Comm.",
+	beDg: "German Comm.",
 	eu: "EU Directive",
 	cbn: "CBN / CNC",
 };
+
+export const REGION_ORDER = ["beFed", "beVlg", "beWal", "beBru", "beCf", "beDg"] as const;
+
+export const AREA_LABELS: Record<string, string> = {
+	tax_finance: "Tax & Finance",
+	constitutional_admin: "Constitutional & Admin",
+	education_culture: "Education & Culture",
+	labor_social: "Labor & Social",
+	justice_civil_penal: "Justice, Civil & Penal",
+	company_economy: "Company & Economy",
+	environment_spatial: "Environment & Spatial",
+	foreign_defense: "Foreign & Defense",
+	health_care: "Health & Care",
+	mobility_infra: "Mobility & Infra",
+};
+
+export const AREA_ORDER = [
+	"tax_finance",
+	"constitutional_admin",
+	"education_culture",
+	"labor_social",
+	"justice_civil_penal",
+	"company_economy",
+	"environment_spatial",
+	"foreign_defense",
+	"health_care",
+	"mobility_infra",
+] as const;

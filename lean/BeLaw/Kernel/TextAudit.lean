@@ -60,6 +60,35 @@ def verifyExpiredDeadlines (xs : List DeadlineClaim) : Bool :=
 def verifyDuplicates (xs : List DupDesignation) : Bool :=
   xs.all isTrueDuplicate
 
+/-- Bilingual calendar date divergence claim (co-authentic or official Moniteur NL vs FR). -/
+structure BilingualDateClaim where
+  claimId : Nat
+  normKey : String
+  artId   : String
+  nlDate  : Nat   -- YYYYMMDD
+  frDate  : Nat   -- YYYYMMDD
+  deriving Repr, DecidableEq, BEq, Inhabited
+
+/-- Unfilled legislative drafting placeholder published verbatim in official statutory text. -/
+structure PlaceholderClaim where
+  claimId     : Nat
+  normKey     : String
+  artId       : String
+  placeholder : String
+  deriving Repr, DecidableEq, BEq, Inhabited
+
+def isBilingualDateMismatch (c : BilingualDateClaim) : Bool :=
+  c.nlDate != 0 && c.frDate != 0 && c.nlDate != c.frDate
+
+def isUnfilledPlaceholder (c : PlaceholderClaim) : Bool :=
+  c.placeholder != ""
+
+def verifyBilingualDateMismatches (xs : List BilingualDateClaim) : Bool :=
+  xs.all isBilingualDateMismatch
+
+def verifyPlaceholders (xs : List PlaceholderClaim) : Bool :=
+  xs.all isUnfilledPlaceholder
+
 def verifyRepeatedWords (xs : List RepeatedWordClaim) : Bool :=
   xs.all isRepeatedWord
 

@@ -13,5 +13,6 @@ import BeLaw.Tax.PB
 import BeLaw.Tax.BTW
 import BeLaw.Tax.Regional
 import BeLaw.Tax.CapitalAndEdgeCases
+import BeLaw.Tax.Reform2026Overlap
 import BeLaw.Accounting.DoubleEntry
 import BeLaw.Gen.All

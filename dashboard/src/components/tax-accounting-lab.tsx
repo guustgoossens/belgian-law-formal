@@ -12,6 +12,7 @@ import { useMemo, useState } from "react";
 import {
 	checkBvDistribution,
 	classifyWvvCompany,
+	computeBssz2026Overlap,
 	computeCarDeductibility,
 	computePB,
 	computeRegionalHomeDuty,
@@ -44,18 +45,19 @@ interface JournalRow {
 export function TaxAccountingLab({ modules }: { modules: FormalModuleInfo[] }) {
 	const [tab, setTab] = useState<LabTab>("venb");
 
-	// VenB state
+	// VenB state (AJ 2027 / 2026 income: €51,000 per Act of 15 July 2026 `2026005724`)
 	const [profit, setProfit] = useState(100_000);
-	const [directorRemun, setDirectorRemun] = useState(45_000);
+	const [directorRemun, setDirectorRemun] = useState(51_000);
 	const [isStarter, setIsStarter] = useState(false);
 	const [isFinancial, setIsFinancial] = useState(false);
 	const [carCo2, setCarCo2] = useState(125);
 	const [carYear, setCarYear] = useState(2026);
 
-	// PB state
+	// PB state + Act of 15 July 2026 (`2026005724`) Art. 91 BSSZ overlap state
 	const [pbIncome, setPbIncome] = useState(55_000);
 	const [pbChildren, setPbChildren] = useState(1);
 	const [pbMuni, setPbMuni] = useState(7.0);
+	const [bsszIncome, setBsszIncome] = useState(41_400);
 
 	// Regional state
 	const [homePrice, setHomePrice] = useState(600_000);
@@ -74,7 +76,7 @@ export function TaxAccountingLab({ modules }: { modules: FormalModuleInfo[] }) {
 	const [journal, setJournal] = useState<JournalRow[]>([
 		{ id: 1, label: "Capital contribution BV (Art. 5:3 WVV)", debitClass: "55 Bank (Class 5)", creditClass: "11 Inbreng (Class 1)", amount: 50_000 },
 		{ id: 2, label: "Advisory invoice issued", debitClass: "40 Klanten (Class 4)", creditClass: "70 Omzet (Class 7)", amount: 120_000 },
-		{ id: 3, label: "Director remuneration (Art. 215 WIB 92)", debitClass: "618 Bezoldiging (Class 6)", creditClass: "55 Bank (Class 5)", amount: 45_000 },
+		{ id: 3, label: "Director remuneration (Art. 215 WIB 92, AJ 2027)", debitClass: "618 Bezoldiging (Class 6)", creditClass: "55 Bank (Class 5)", amount: 51_000 },
 	]);
 	const [newDesc, setNewDesc] = useState("Purchase office hardware (MAR 24)");
 	const [newAmt, setNewAmt] = useState(8_500);
@@ -93,6 +95,7 @@ export function TaxAccountingLab({ modules }: { modules: FormalModuleInfo[] }) {
 	);
 	const carDed = computeCarDeductibility(carCo2, 95, carYear);
 	const pb = useMemo(() => computePB(pbIncome, pbChildren, pbMuni), [pbIncome, pbChildren, pbMuni]);
+	const bssz = useMemo(() => computeBssz2026Overlap(bsszIncome), [bsszIncome]);
 	const homeDuty = useMemo(() => computeRegionalHomeDuty(homePrice), [homePrice]);
 	const inheritance = useMemo(
 		() => computeRegionalInheritance(inhMovable, inhImmovable),
@@ -128,7 +131,7 @@ export function TaxAccountingLab({ modules }: { modules: FormalModuleInfo[] }) {
 			<div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
 				<div>
 					<span className="text-[10px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
-						Executable Belgian Tax &amp; Accounting Formal Models · 57 Proved Theorems
+						Executable Belgian Tax &amp; Accounting Formal Models · 61 Proved Theorems
 					</span>
 					<h2 className="font-heading text-3xl text-foreground tracking-tight">
 						Interactive Tax &amp; Accounting Formal Lab
@@ -158,9 +161,9 @@ export function TaxAccountingLab({ modules }: { modules: FormalModuleInfo[] }) {
 						<CardHeader className="border-b border-border/50 pb-3">
 							<div className="flex items-center justify-between gap-2 flex-wrap">
 								<div>
-									<CardTitle className="text-2xl">Art. 215 WIB 92 · Vennootschapsbelasting</CardTitle>
+									<CardTitle className="text-2xl">Art. 215 WIB 92 · Vennootschapsbelasting (AJ 2027)</CardTitle>
 									<CardDescription>
-										Explore the €45,000 director remuneration cliff proved in <code className="font-mono">BeLaw.Tax.VenB.venb_director_remun_cliff_witness</code>.
+										Act of 15 July 2026 (<code className="font-mono">2026005724</code>, Art. 80 &amp; 88) raised the minimum director pay for 2026 income / AJ 2027 from €45,000 to indexed <strong>€51,000</strong> (€25,000 × Art. 178 §3 index), proved in <code className="font-mono">BeLaw.Tax.VenB.venb_director_remun_cliff_witness</code>.
 									</CardDescription>
 								</div>
 								<div className="flex items-center gap-1.5">
@@ -168,19 +171,19 @@ export function TaxAccountingLab({ modules }: { modules: FormalModuleInfo[] }) {
 										type="button"
 										onClick={() => {
 											setProfit(100_000);
-											setDirectorRemun(45_000);
+											setDirectorRemun(51_000);
 											setIsStarter(false);
 											setIsFinancial(false);
 										}}
 										className="rounded-md border border-border bg-muted/60 px-2.5 py-1 text-[11px] font-medium hover:bg-muted cursor-pointer"
 									>
-										€45,000 (Safe)
+										€51,000 (Safe)
 									</button>
 									<button
 										type="button"
 										onClick={() => {
 											setProfit(100_000);
-											setDirectorRemun(44_999);
+											setDirectorRemun(50_999);
 											setIsStarter(false);
 											setIsFinancial(false);
 										}}
@@ -191,7 +194,7 @@ export function TaxAccountingLab({ modules }: { modules: FormalModuleInfo[] }) {
 											borderColor: "var(--status-red-dot)",
 										}}
 									>
-										Trigger €44,999 Cliff (+€5k)
+										Trigger €50,999 Cliff (+€5k)
 									</button>
 								</div>
 							</div>
@@ -239,7 +242,7 @@ export function TaxAccountingLab({ modules }: { modules: FormalModuleInfo[] }) {
 										onChange={(e) => setIsStarter(e.target.checked)}
 										className="accent-primary"
 									/>
-									<span>Starter company (&lt; 4 financial years — exempt from €45k rule)</span>
+									<span>Starter company (&lt; 4 financial years — exempt from €51k rule)</span>
 								</label>
 								<label className="inline-flex items-center gap-2 cursor-pointer">
 									<input
@@ -503,6 +506,58 @@ export function TaxAccountingLab({ modules }: { modules: FormalModuleInfo[] }) {
 										strokeWidth="1.5"
 									/>
 								</svg>
+							</div>
+
+							{/* Act of 15 July 2026 (`2026005724`) Art. 91 BSSZ Enacted Bracket Overlap */}
+							<div
+								className="rounded-lg border p-3.5 space-y-2.5"
+								style={{
+									backgroundColor: bssz.overlap ? "var(--status-red-bg)" : "var(--muted)",
+									borderColor: bssz.overlap ? "var(--status-red-dot)" : "var(--border)",
+								}}
+							>
+								<div className="flex items-center justify-between flex-wrap gap-2">
+									<div>
+										<div className="text-xs font-semibold text-foreground">
+											Act of 15 July 2026 (<code className="font-mono">2026005724</code>) Art. 91 · Enacted BSSZ Bracket Overlap
+										</div>
+										<p className="text-[11px] text-muted-foreground">
+											Branch 2 runs up to <strong>€41,630.00</strong> while Branch 3 starts above <strong>€41,360.00</strong> (transposed digits in both NL &amp; FR).
+										</p>
+									</div>
+									<StatusChip tone={bssz.overlap ? "red" : "green"} dot={false}>
+										{bssz.overlap ? "CONFLICTING BRANCHES" : "Single branch"}
+									</StatusChip>
+								</div>
+								<label className="block space-y-1 text-xs">
+									<div className="flex justify-between">
+										<span className="text-muted-foreground">Household Income (Art. 108 §1)</span>
+										<span className="font-mono font-semibold text-foreground">{formatEur(bsszIncome, 2)}</span>
+									</div>
+									<input
+										type="range"
+										min={41_200}
+										max={41_800}
+										step={10}
+										value={bsszIncome}
+										onChange={(e) => setBsszIncome(Number(e.target.value))}
+										className="w-full accent-primary cursor-pointer"
+									/>
+								</label>
+								<div className="grid grid-cols-2 gap-2 text-xs">
+									<div className="rounded-md border border-border bg-card p-2">
+										<div className="text-[10px] text-muted-foreground">Branch 2 (≤ €41,630.00)</div>
+										<div className="font-mono font-semibold text-foreground">
+											{bssz.inBranch2 ? formatEur(bssz.branch2Eur, 2) : "Does not apply"}
+										</div>
+									</div>
+									<div className="rounded-md border border-border bg-card p-2">
+										<div className="text-[10px] text-muted-foreground">Branch 3 (&gt; €41,360.00)</div>
+										<div className="font-mono font-semibold text-foreground">
+											{bssz.inBranch3 ? formatEur(bssz.branch3Eur, 2) : "Does not apply"}
+										</div>
+									</div>
+								</div>
 							</div>
 						</CardContent>
 					</Card>

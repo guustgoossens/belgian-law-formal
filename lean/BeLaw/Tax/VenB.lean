@@ -36,9 +36,17 @@ def venbKmoBrackets : List TaxBracket :=
   , { label := "WIB 92 Art. 215 lid 2 schijf 2 (25%)", lo := 100000, hi := none, rateBps := 2500 }
   ]
 
-/-- Art. 215 lid 3 4° WIB 92: minimum director remuneration condition (€45,000, >= taxable profit, or 4-year starter). -/
-def satisfiesDirectorRemunRule (c : VenBCompany) : Bool :=
+/-- Art. 215 lid 3 4° WIB 92 (AJ 2026 / 2025 income, historical): €45,000 minimum director pay. -/
+def satisfiesDirectorRemunRule2025 (c : VenBCompany) : Bool :=
   c.isStarter4Yr || c.directorRemunEur >= 45000 || c.directorRemunEur >= c.taxableProfitEur
+
+/--
+  Art. 215 lid 3 4° WIB 92 (AJ 2027 / 2026 income, enacted by Act of 15 July 2026 `2026005724`,
+  Art. 80 & Art. 88): base €25,000 indexed per Art. 178 § 3, lid 1, 2° rounded to nearest €1,000
+  = €51,000 minimum director remuneration (or >= taxable profit, or 4-year starter).
+-/
+def satisfiesDirectorRemunRule (c : VenBCompany) : Bool :=
+  c.isStarter4Yr || c.directorRemunEur >= 51000 || c.directorRemunEur >= c.taxableProfitEur
 
 /-- Art. 215 lid 2–3 WIB 92: full statutory eligibility for the 20% reduced KMO corporate rate. -/
 def qualifiesForKmoRate (c : VenBCompany) : Bool :=
@@ -120,55 +128,62 @@ theorem venb_kmo_tax_monotone (p q : Nat) (h : p ≤ q) :
   rw [venbKmoTaxScaled_piecewise, venbKmoTaxScaled_piecewise]
   split <;> split <;> omega
 
-/-! ### Constructive Proof of the Art. 215 lid 3 4° Director Remuneration Cliff -/
+/-! ### Constructive Proof of the Art. 215 lid 3 4° Director Remuneration Cliff (2026 Income / AJ 2027: €51,000) -/
 
-/-- Witness company: eligible KMO with €100,000 taxable profit and €45,000 director remuneration. -/
-def kmoAt45000 : VenBCompany :=
+/-- Witness company: eligible KMO with €100,000 taxable profit and €51,000 director remuneration (AJ 2027 threshold per Act of 15 July 2026 `2026005724`). -/
+def kmoAt51000 : VenBCompany :=
   { taxableProfitEur         := 100000
   , isKmoArt124WVV           := true
-  , directorRemunEur         := 45000
+  , directorRemunEur         := 51000
   , isStarter4Yr             := false
   , isFinancialCompany       := false
   , sharesHeldByCompaniesPct := 0
   , dividendsEur             := 0
   }
 
-/-- Identical KMO with director remuneration €1 lower (€44,999). -/
-def kmoAt44999 : VenBCompany :=
-  { kmoAt45000 with directorRemunEur := 44999 }
+/-- Identical KMO with director remuneration €1 lower (€50,999). -/
+def kmoAt50999 : VenBCompany :=
+  { kmoAt51000 with directorRemunEur := 50999 }
 
-/-- Tax as a function of remuneration shortfall below €45,000 (`0` -> €45,000; `1` -> €44,999). -/
+/-- Tax as a function of remuneration shortfall below €51,000 (`0` -> €51,000; `1` -> €50,999). -/
 def venbTaxByRemunShortfall (shortfallEur : Nat) : Nat :=
-  venbTaxEur { kmoAt45000 with directorRemunEur := 45000 - shortfallEur }
+  venbTaxEur { kmoAt51000 with directorRemunEur := 51000 - shortfallEur }
 
-/-- Formal `TaxCliffWitness` capturing the 500,000% Art. 215 lid 3 4° cliff (+€5,000 tax for -€1 salary). -/
+/-- Formal `TaxCliffWitness` capturing the 500,000% Art. 215 lid 3 4° cliff (+€5,000 tax for -€1 salary at €51,000, AJ 2027). -/
 def directorRemunCliffWitness : TaxCliffWitness :=
-  { statute      := "WIB 92 Art. 215 lid 3 4° (minimum bezoldiging bedrijfsleider €45.000)"
-  , beforeInput  := 45000
-  , afterInput   := 44999
-  , taxBefore    := venbTaxEur kmoAt45000
-  , taxAfter     := venbTaxEur kmoAt44999
-  , marginalJump := venbTaxEur kmoAt44999 - venbTaxEur kmoAt45000
+  { statute      := "WIB 92 Art. 215 lid 3 4° (Act 15 Jul 2026 `2026005724`, AJ 2027 minimum €51.000)"
+  , beforeInput  := 51000
+  , afterInput   := 50999
+  , taxBefore    := venbTaxEur kmoAt51000
+  , taxAfter     := venbTaxEur kmoAt50999
+  , marginalJump := venbTaxEur kmoAt50999 - venbTaxEur kmoAt51000
   , isCliff      := hasCliff venbTaxByRemunShortfall 0 1 1
   }
 
 /--
-  Constructive kernel proof of the Belgian Art. 215 lid 3 4° director remuneration cliff:
-  dropping director salary by €1 (from €45,000 to €44,999) causes corporate tax on €100,000
+  Constructive kernel proof of the Belgian Art. 215 lid 3 4° director remuneration cliff (AJ 2027 / 2026 income):
+  dropping director salary by €1 (from €51,000 to €50,999) causes corporate tax on €100,000
   profit to jump instantaneously from €20,000 to €25,000 (+€5,000 tax, 500,000% marginal cliff).
 -/
 theorem venb_director_remun_cliff_witness :
-    qualifiesForKmoRate kmoAt45000 = true
-    ∧ qualifiesForKmoRate kmoAt44999 = false
-    ∧ venbTaxEur kmoAt45000 = 20000
-    ∧ venbTaxEur kmoAt44999 = 25000
+    qualifiesForKmoRate kmoAt51000 = true
+    ∧ qualifiesForKmoRate kmoAt50999 = false
+    ∧ venbTaxEur kmoAt51000 = 20000
+    ∧ venbTaxEur kmoAt50999 = 25000
     ∧ directorRemunCliffWitness.marginalJump = 5000
     ∧ directorRemunCliffWitness.isCliff = true := by
   decide +kernel
 
-/-- Four-year starter exemption (Art. 215 lid 3 4° in fine) eliminates the €45,000 cliff for starters. -/
+/-- Historical AJ 2026 (€45,000) vs AJ 2027 (€51,000): a €45,000 salary qualified in 2025 but triggers the cliff in 2026. -/
+theorem venb_45000_outdated_in_2026 :
+    satisfiesDirectorRemunRule2025 { kmoAt51000 with directorRemunEur := 45000 } = true
+    ∧ satisfiesDirectorRemunRule { kmoAt51000 with directorRemunEur := 45000 } = false
+    ∧ venbTaxEur { kmoAt51000 with directorRemunEur := 45000 } = 25000 := by
+  decide +kernel
+
+/-- Four-year starter exemption (Art. 215 lid 3 4° in fine) eliminates the €51,000 cliff for starters. -/
 theorem venb_starter_exempt_from_director_cliff :
-    venbTaxEur { kmoAt44999 with isStarter4Yr := true } = 20000 := by
+    venbTaxEur { kmoAt50999 with isStarter4Yr := true } = 20000 := by
   decide +kernel
 
 /-! ### DBI-aftrek (Art. 202–203 WIB 92) & Korfbepaling / Basket Rule (Art. 207 WIB 92) -/

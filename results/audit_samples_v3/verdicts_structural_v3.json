@@ -1,0 +1,789 @@
+{
+  "repeated_word": {
+    "sampleSize": 50,
+    "confirmed": 50,
+    "refuted": 0,
+    "precisionPct": 100.0,
+    "fpPatterns": [],
+    "items": [
+      {
+        "id": "C-00275",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"les les\" in official French statutory prose of 1997035456 Art. 37viciesquinquies, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01394",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2022043277 Art. 104, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01001",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"par par\" in official French statutory prose of 2016003166 Art. 22, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01113",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"du du\" in official French statutory prose of 2018011795 Art. 208, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00150",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 1994003019 Art. 2.11.8, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00888",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"du du\" in official French statutory prose of 2014003229 Art. 3, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01013",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2016011092 Art. 383, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00696",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"des des\" in official French statutory prose of 2008204571 Art. 2/13, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00058",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"les les\" in official French statutory prose of 1971081607 Art. 6, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00982",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2015022159 Art. 12, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00109",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"une une\" in official French statutory prose of 1990099963 Art. 36, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00214",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 1995035716 Art. 16.6.1, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01012",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2016011092 Art. 338, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01302",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2021030816 Art. 8, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01068",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word typo 'de de' (for 'de ce': 'du contrôle de de comité') in official French statutory prose of Art. 19, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01320",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2021034391 Art. 25, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01351",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2022020069 Art. 9, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00825",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"les les\" in official French statutory prose of 2012203962 Art. 17, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01418",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2023042704 Art. 30, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00803",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"dans dans\" in official French statutory prose of 2012003296 Art. 271/3, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00343",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 1999029087 Art. 8, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01504",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2025005578 Art. 216, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01218",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2019042103 Art. 9, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00016",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word 'avec avec' in official French statutory division heading immediately after Art. M ('coordonnés avec avec la loi du 27 mai 1947'), confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00812",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2012035749 Art. 48, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00811",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"du du\" in official French statutory prose of 2012035076 Art. 54, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00716",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2009035356 Art. 192/15, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00714",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"par par\" in official French statutory prose of 2009035356 Art. 14, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01003",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2016003373 Art. 59/8, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00281",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 1997035456 Art. 173quinquies/1, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01405",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2023030243 Art. 9, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00036",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"avec avec\" in official French statutory prose of 1967101053 Art. 555/1, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01502",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2025005504 Art. 17, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00800",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"du du\" in official French statutory prose of 2012003296 Art. 3, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01333",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2021043642 Art. 122, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00974",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2015000789 Art. 2, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00411",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"sur sur\" in official French statutory prose of 2002003392 Art. 37sexies, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01186",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2019011711 Art. 3, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01490",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2024011000 Art. 183, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01416",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2023042704 Art. 26, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01208",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2019040084 Art. 94, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01459",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2024000604 Art. 25, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01002",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2016003373 Art. 59/5, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00590",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2006009456 Art. 60, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-00732",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2009035580 Art. 4.1.31, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01385",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"les les\" in official French statutory prose of 2022040073 Art. 19, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01417",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2023042704 Art. 28, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01154",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2018032457 Art. III.76, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01008",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2016009064 Art. 221, confirmed in both LawCodex/be and legalize-be."
+      },
+      {
+        "id": "C-01517",
+        "verdict": "CONFIRMED",
+        "reason": "Unambiguous verbatim doubled word \"de de\" in official French statutory prose of 2025009890 Art. 2, confirmed in both LawCodex/be and legalize-be."
+      }
+    ]
+  },
+  "abolished_code": {
+    "sampleSize": 50,
+    "confirmed": 44,
+    "refuted": 6,
+    "precisionPct": 88.0,
+    "fpPatterns": [
+      "Spent one-shot company incorporation or merger mandates (C-00454, C-00584, C-00935)",
+      "Act silently repealed/superseded in full despite stale Justel in_force metadata (C-00594)",
+      "Pre-1994 constitutional competence-basis enactment recital (C-00146)",
+      "Definition scoped solely to an expired temporary crisis chapter (C-00756)"
+    ],
+    "items": [
+      {
+        "id": "C-00898",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2014003264 Art. 59 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00939",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2014031574 Art. 16 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00691",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2008203684 Art. 56 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00690",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2008203684 Art. 55 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00897",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2014003264 Art. 55 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00996",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2015201817 Art. 4 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00417",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2002014105 Art. 6 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00698",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2008A24327 Art. 84 actively applies/cites abolished Wet Boekhouding 1975 (wet van 17 juli 1975 op de boekhouding / loi du 17 juillet 1975 relative à la comptabilité) in both NL and FR."
+      },
+      {
+        "id": "C-00894",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2014003264 Art. 13 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00454",
+        "verdict": "REFUTED",
+        "reason": "Spent one-shot 2002 incorporation authorization ('machtiging tot oprichting van een naamloze vennootschap, genaamd T-Groep'); does not ongoingly subject T-Groep to abolished W.Venn. (1999)."
+      },
+      {
+        "id": "C-00892",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2014003264 Art. 2 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00903",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2014003264 Art. 76/12 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00594",
+        "verdict": "REFUTED",
+        "reason": "Entire Act of 10 June 2006 (coordinated 15 Sept 2006) was completely repealed in 2013 by WER Book IV/XV (2013011190 art. 6 & 2013011561 art. 3); stale Justel in_force status on uncoordinated source act."
+      },
+      {
+        "id": "C-00020",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 1955072010 Art. 1 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00525",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2004200252 Art. 57ter actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00507",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2004031162 Art. 15 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00574",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2005036605 Art. 238 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-01066",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2017010446 Art. 15 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des Sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-01070",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2017010446 Art. 29 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des Sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00904",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2014003264 Art. 76/13 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00905",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2014003264 Art. 76/14 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00742",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2009201778 Art. 6 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00694",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2008204512 Art. 10 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00018",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 1948092002 Art. 15 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00564",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2005031270 Art. 3 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00239",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 1996122451 Art. 49 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-01065",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2017010446 Art. 11 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des Sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00895",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2014003264 Art. 17 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00441",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2002029331 Art. 14 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00628",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2007003184 Art. 3 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00381",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2001003254 Art. 12 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00893",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2014003264 Art. 11 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-01157",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2018040307 Art. 101/1. actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00900",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2014003264 Art. 76/7 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00565",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2005031270 Art. 9 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00440",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2002029331 Art. 9 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00584",
+        "verdict": "REFUTED",
+        "reason": "Spent one-shot 2006 statutory merger mandate ordering FIM and FPM to merge by 1 Sept / 1 Dec 2006 under W.Venn. arts. 693-704 (executed Nov 2006)."
+      },
+      {
+        "id": "C-00287",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 1998003158 Art. 7 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00689",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2008203684 Art. 39 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-01067",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2017010446 Art. 17 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des Sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00146",
+        "verdict": "REFUTED",
+        "reason": "Pre-1994 constitutional competence-basis enactment recital ('aangenomen in toepassing van artikel 59quinquies van de Grondwet' on 8 July 1993), not a substantive rule actively subjecting anyone to pre-1994 constitutional numbering."
+      },
+      {
+        "id": "C-00935",
+        "verdict": "REFUTED",
+        "reason": "Spent one-shot 2014 incorporation authorization empowering Brussels Government and ACTIRIS to incorporate a single SA; not an ongoing substantive governance clause."
+      },
+      {
+        "id": "C-00383",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2001003254 Art. 20 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00746",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2009202359 Art. 2 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00038",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 1967101055 Art. 703 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00094",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 1988062450 Art. 263nonies actively applies/cites abolished Wet Boekhouding 1975 (wet van 17 juli 1975 met betrekking tot de boekhouding / loi du 17 juillet 1975 relative à la comptabilité) in both NL and FR."
+      },
+      {
+        "id": "C-01085",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2017031388 Art. 5 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00527",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2004200762 Art. 15 actively applies/cites abolished W.Venn. (1999) (Wetboek van vennootschappen / Code des sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-01201",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision in 2019030252 Art. 6 actively applies/cites abolished W.Venn. (1999) (Wetboek van Vennootschappen / Code des Sociétés) in both NL and FR."
+      },
+      {
+        "id": "C-00756",
+        "verdict": "REFUTED",
+        "reason": "Definition of WCO 2009 used solely in Chapter 10's spent temporary 2010 self-employed crisis measure whose eligibility window expired on 31 December 2010 (Art. 34, § 1)."
+      }
+    ]
+  },
+  "ref_to_repealed": {
+    "sampleSize": 50,
+    "confirmed": 33,
+    "refuted": 17,
+    "precisionPct": 66.0,
+    "fpPatterns": [
+      "Source article itself repealed, expired/sunset, or annulled by Constitutional Court (C-00719, C-00721, C-01282, C-00069, C-00635, C-00359)",
+      "Transitional / spent historical cohort / legacy wind-down clause where target was valid or saved for that cohort (C-00117, C-00148, C-00145, C-00645, C-00042, C-00044, C-00039, C-00657)",
+      "External act/annex reference mis-attributed to same act (C-00025, C-00176)",
+      "Target article re-enacted in Belgian law but omitted by Justel consolidation error (C-00510)"
+    ],
+    "items": [
+      {
+        "id": "C-00025",
+        "verdict": "REFUTED",
+        "reason": "External act reference: Art. 64 e) cites 'artikel 1 van de op 21 mei 1964 gecoordineerde wetten betreffende het personeel in Afrika', not Art. 1 of 1963071701."
+      },
+      {
+        "id": "C-00004",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1886100750 Art. 88 genuinely cites repealed VELDWETBOEK art_59 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00255",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1997029337 Art. 5 genuinely cites repealed 1997029337 art_68 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00023",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1962043050 Art. 68 genuinely cites repealed 1962043050 art_63 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00040",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1967102410 Art. 7 genuinely cites repealed 1967102410 art_4 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00672",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2008029287 Art. 22/4 genuinely cites repealed 2008029287 art_2 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00667",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2008029008 Art. 8 genuinely cites repealed 2008029008 art_7 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00390",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2001027238 Art. 20 genuinely cites repealed 2001027238 art_19 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00671",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2008029287 Art. 22/3 genuinely cites repealed 2008029287 art_17 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00256",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1997029337 Art. 5 genuinely cites repealed 1997029337 art_67 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-01027",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2016035094 Art. 10 genuinely cites repealed 2016035094 art_4 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00254",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1997029337 Art. 5 genuinely cites repealed 1997029337 art_67 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00517",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2004036021 Art. 72bis genuinely cites repealed 2004036021 art_2 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00337",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1999021582 Art. 2 genuinely cites repealed 1999021582 art_9 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00499",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2004029137 Art. 8 genuinely cites repealed 2004029137 art_7 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00117",
+        "verdict": "REFUTED",
+        "reason": "Spent transitional provision: Art. 46bis §§ 1-2 is a one-shot 1 January 1998 staff-transfer rule (Proximus Ombudsman to BIPT) enacted when Art. 73 § 2 was in force."
+      },
+      {
+        "id": "C-00852",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2013036154 Art. 3.9.1.0.3 genuinely cites repealed VLAAMSE-CODEX-FISC art_3.10.3.1.4 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00719",
+        "verdict": "REFUTED",
+        "reason": "Source article not live: Art. 4.1.8 (Sub-section 1, arts. 4.1.8-4.1.11) was annulled by Constitutional Court Judgment no. 145/2013 of 7 November 2013."
+      },
+      {
+        "id": "C-00795",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2011A35474 Art. 2 genuinely cites repealed CODEX-SECUNDAIR-ON art_157/1 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-01282",
+        "verdict": "REFUTED",
+        "reason": "Spent temporary COVID-19 measure: KB nr. 20 Art. 72 sunsets all measures in the decree at latest on 31 December 2025."
+      },
+      {
+        "id": "C-00148",
+        "verdict": "REFUTED",
+        "reason": "1993 transitional budgetary liability-allocation clause (Decreet III Art. 9) allocating pre-transfer obligations prior to the 1993 property transfer under Art. 5; retained solely as historical transitional rule when Arts. 1-8 were repealed in 2014."
+      },
+      {
+        "id": "C-00210",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1995035716 Art. 2.1.15 genuinely cites repealed 1995035716 art_2.1.7 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00436",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2002029138 Art. 2 genuinely cites repealed 2002029138 art_51 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00145",
+        "verdict": "REFUTED",
+        "reason": "1993 transitional budgetary liability-allocation clause (Decreet II Art. 9) allocating pre-transfer obligations prior to the 1993 property transfer under Art. 5; retained solely as historical transitional rule when Arts. 1-8 were repealed in 2014."
+      },
+      {
+        "id": "C-00724",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2009035411 Art. 4.3.1 genuinely cites repealed 2009035411 art_4.2.9 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00540",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2004A27184 Art. L3115-1 genuinely cites repealed WETBOEK-VAN-DE-PLA art_l3133-4 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00645",
+        "verdict": "REFUTED",
+        "reason": "Spent temporary provision: Art. 196sexies § 6, 1° applies strictly to limited-duration projects in school year 2016-2017, during which Art. 69 was still in force (repealed 01-09-2017)."
+      },
+      {
+        "id": "C-00510",
+        "verdict": "REFUTED",
+        "reason": "Target is actually live in Belgian law: Art. 47/1 was explicitly re-enacted by DVR 2024-04-26/49 art. 14 (2024005594, effective 17-06-2024, same decree that inserted Art. 44 § 3, 5°); Justel omitted art. 14 during consolidation."
+      },
+      {
+        "id": "C-00069",
+        "verdict": "REFUTED",
+        "reason": "Source reference is itself repealed: Art. 56 carries explicit NOTA 'art. 56 opgeheven, met uitzondering van § 3 voor de verwijzing naar artikel 60, § 7', so § 3's reference to Art. 55 is repealed."
+      },
+      {
+        "id": "C-00268",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1997029337 Art. 60 genuinely cites repealed 1997029337 art_67 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00891",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2014003229 Art. 307 genuinely cites repealed 2014003229 art_333 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00176",
+        "verdict": "REFUTED",
+        "reason": "External act reference: Art. 37bis § 1 H cites 'artikel 24, § 2, van voornoemde bijlage' (Annex to Royal Decree of 14 September 1984 on medical nomenclature), not Art. 24 of 1994071451."
+      },
+      {
+        "id": "C-00042",
+        "verdict": "REFUTED",
+        "reason": "Historical pre-1977 pension cohort rule: Art. 29 §§ 1-3 apply only to pensions starting before 1 Jan 1977 (superseded by Art. 29bis for >=1977), and target Art. 18 remains expressly in force for all pre-1991 pensions per W 1990-07-20/34 art. 16."
+      },
+      {
+        "id": "C-00920",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2014029203 Art. 7 genuinely cites repealed 2014029203 art_6 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00029",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1964032508 Art. 16 genuinely cites repealed 1964032508 art_13bis in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00308",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1998029332 Art. 59 genuinely cites repealed 1998029332 art_3 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00854",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2013036154 Art. 3.12.3.0.1 genuinely cites repealed VLAAMSE-CODEX-FISC art_2.10.6.0.2 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00075",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1977071850 Art. 9 genuinely cites repealed 1977071850 art_139 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00045",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1967102410 Art. 29bis genuinely cites repealed 1967102410 art_18bis in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00922",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2014029203 Art. 41 genuinely cites repealed 2014029203 art_6 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00796",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2011A35474 Art. 22/24 genuinely cites repealed CODEX-SECUNDAIR-ON art_314/8 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00721",
+        "verdict": "REFUTED",
+        "reason": "Source article not live: Art. 4.1.13 was annulled by Constitutional Court Judgment no. 145/2013 of 7 November 2013."
+      },
+      {
+        "id": "C-00635",
+        "verdict": "REFUTED",
+        "reason": "Source article not live: Art. 34 (with Arts. 30-37) was repealed effective 1 January 2022 by DFG 2019-05-03/60 art. 46 as amended by BFG 2021-02-11/25 art. 4; stale Justel file not updated past 2019."
+      },
+      {
+        "id": "C-00044",
+        "verdict": "REFUTED",
+        "reason": "Historical 1973-1976 pension cohort rule: Art. 29 § 3, 4° applies only to 1973-1976 pensions (superseded by Art. 29bis for >=1977), and target Art. 18 remains expressly in force for all pre-1991 pensions per W 1990-07-20/34 art. 16."
+      },
+      {
+        "id": "C-00039",
+        "verdict": "REFUTED",
+        "reason": "Spent historical pre-1926 employment transitional clause in Art. 7 ('tewerkstelling die aan 1 januari 1926 voorafgaat'), and target Art. 11 remained expressly in force for all pre-1991 pensions per W 1990-07-20/34 art. 16."
+      },
+      {
+        "id": "C-00263",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1997029337 Art. 32 genuinely cites repealed 1997029337 art_67 in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00119",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 1991021064 Art. 54/4 genuinely cites repealed 1991021064 art_148bis in both NL and FR (verified repealed in LawCodex/be)."
+      },
+      {
+        "id": "C-00359",
+        "verdict": "REFUTED",
+        "reason": "Source article not live: Art. 89 was repealed effective 1 January 2012 by DVR 2010-07-09/26 art. IV.52 (stale TOEKOMSTIG RECHT tag in Justel file frozen at 31-12-2010)."
+      },
+      {
+        "id": "C-00657",
+        "verdict": "REFUTED",
+        "reason": "Transitional wind-down provision: Audit Act of 7 December 2016 (2016011493 arts. 144 & 147) repealed the 1953 Act on 31-12-2016, preserving Art. 60 solely for legacy disciplinary files already referred under Art. 53 before 31-12-2016."
+      },
+      {
+        "id": "C-00519",
+        "verdict": "CONFIRMED",
+        "reason": "Live substantive provision 2004036021 Art. 73bis genuinely cites repealed 2004036021 art_2 in both NL and FR (verified repealed in LawCodex/be)."
+      }
+    ]
+  }
+}

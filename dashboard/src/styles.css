@@ -1,6 +1,6 @@
 @import "tailwindcss";
 @import "@fontsource-variable/geist";
-@import "@fontsource/instrument-serif";
+@import "@fontsource-variable/zalando-sans";
 
 * {
 	scrollbar-width: thin;
@@ -174,7 +174,7 @@
 
 @theme inline {
 	--font-sans: "Geist Variable", -apple-system, BlinkMacSystemFont, sans-serif;
-	--font-heading: "Instrument Serif", Georgia, serif;
+	--font-heading: "Zalando Sans Variable", "Geist Variable", -apple-system, sans-serif;
 
 	--color-background: var(--background);
 	--color-foreground: var(--foreground);
@@ -240,4 +240,10 @@
 	svg.tabler-icon {
 		stroke-width: 1.75;
 	}
+}
+
+/* Pacium display type: Zalando Sans 500, tight (Exposure is licensed for pacium.com only). */
+.font-heading {
+	font-weight: 500;
+	letter-spacing: -0.025em;
 }

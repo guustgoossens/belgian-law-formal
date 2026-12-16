@@ -189,7 +189,7 @@ export function DefectBoard({ faults, stats }: { faults: VerifiedFault[]; stats:
 				{/* Action title + tier tally */}
 				<div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3 px-5 pt-5 pb-4">
 					<div className="max-w-3xl">
-						<h1 className="font-heading text-[28px] leading-[1.15] tracking-tight text-balance">
+						<h1 className="font-heading text-xl leading-[1.25] tracking-tight text-balance">
 							Checking {stats.laws} Belgian tax and accounting laws found {faults.length} defects in the
 							enacted text, {tierCounts.high ?? 0} of them high-impact
 						</h1>

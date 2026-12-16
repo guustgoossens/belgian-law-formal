@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@fontsource-variable/geist": "^5.2.5",
-    "@fontsource/instrument-serif": "^5.2.5",
+    "@fontsource-variable/zalando-sans": "5.3.1",
     "@tabler/icons-react": "^3.31.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -23,9 +23,9 @@
     "@tailwindcss/vite": "^4.1.4",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
     "tailwindcss": "^4.1.4",
     "typescript": "^5.8.3",
-    "vite": "^6.3.5",
-    "@vitejs/plugin-react": "^4.4.1"
+    "vite": "^6.3.5"
   }
 }

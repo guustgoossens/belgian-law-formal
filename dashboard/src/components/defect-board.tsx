@@ -414,9 +414,9 @@ function Square({
 			onFocus={() => onHover(fault.id)}
 			onClick={() => onSelect(fault.id)}
 			className={cn(
-				"relative grid h-9 w-9 place-items-center rounded-lg text-white cursor-pointer outline-none transition-[transform,box-shadow] duration-100",
+				"relative grid h-9 w-9 place-items-center rounded-lg text-white cursor-pointer outline-none transition-[filter,box-shadow] duration-100 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
 				"shadow-[inset_0_0_0_1px_rgb(255_255_255/0.12),0_1px_2px_rgb(10_10_10/0.08)]",
-				(hovered || selected) && "scale-110 z-10",
+				hovered && !selected && "brightness-110",
 				selected && "ring-2 ring-foreground ring-offset-2 ring-offset-background",
 			)}
 			style={{ backgroundColor: color, opacity: fault.severity === "low" ? 0.55 : 1 }}

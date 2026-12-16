@@ -102,7 +102,16 @@ export function App() {
 
 			<main className="min-h-0 flex-1">
 				{view === "defects" ? (
-					<DefectBoard faults={data.faults} />
+					<DefectBoard
+						faults={data.faults}
+						stats={{
+							laws: data.kpis.normsVerified,
+							articles: data.kpis.articlesVerified,
+							refs: data.kpis.refsKernelChecked,
+							rejected: data.kpis.refutedCandidates,
+							asOf: new Date(data.asOfDate).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }),
+						}}
+					/>
 				) : (
 					<div className="h-full overflow-y-auto">
 						<div className="mx-auto max-w-6xl px-5 py-6">

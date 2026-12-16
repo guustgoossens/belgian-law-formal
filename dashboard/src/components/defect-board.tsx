@@ -53,6 +53,16 @@ const FAMILY_SHORT: Record<string, string> = {
 	logic: "Logic",
 };
 
+const FAMILY_PLAIN: Record<string, string> = {
+	reference: "A law cites an article that does not exist.",
+	bilingual: "The Dutch and French texts, both official, say different things.",
+	outdated: "A law in force still cites an abolished code, such as the old Companies Code.",
+	numbering: "The same article number appears twice in one code.",
+	logic: "Lean found a case where the rule contradicts itself, or where earning €1 more costs over €1 in tax.",
+	temporal: "A reference points to a provision that is set to expire.",
+	wording: "A doubled word in the official text, such as \u201cde de\u201d.",
+};
+
 function FamilyIcon({ family, className }: { family: string; className?: string }) {
 	const Icon = FAMILY_ICON[family] ?? IconLinkOff;
 	return <Icon className={className} stroke={1.75} />;
@@ -64,7 +74,15 @@ function tierRank(t: Tier) {
 
 /* ------------------------------------------------------------------ */
 
-export function DefectBoard({ faults }: { faults: VerifiedFault[] }) {
+export interface BoardStats {
+	laws: number;
+	articles: number;
+	refs: number;
+	rejected: number;
+	asOf: string;
+}
+
+export function DefectBoard({ faults, stats }: { faults: VerifiedFault[]; stats: BoardStats }) {
 	const [query, setQuery] = useState("");
 	const [tiers, setTiers] = useState<Set<Tier>>(new Set());
 	const [families, setFamilies] = useState<Set<string>>(new Set());
@@ -168,15 +186,24 @@ export function DefectBoard({ faults }: { faults: VerifiedFault[] }) {
 		<div className="flex h-full min-h-0 flex-col overflow-y-auto md:flex-row md:overflow-hidden">
 			{/* Left: the board */}
 			<section className="flex min-w-0 shrink-0 flex-col md:min-h-0 md:flex-1 md:shrink">
-				{/* Headline + tier tally */}
-				<div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2 px-5 pt-5 pb-3">
-					<div className="flex items-baseline gap-3">
-						<span className="font-heading text-5xl leading-none tracking-tight tabular-nums">
-							{filtered.length}
-						</span>
-						<span className="text-sm text-muted-foreground">
-							{filtered.length === faults.length ? "defects in Belgian law" : `of ${faults.length} defects`}
-						</span>
+				{/* Action title + tier tally */}
+				<div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3 px-5 pt-5 pb-4">
+					<div className="max-w-3xl">
+						<h1 className="font-heading text-[28px] leading-[1.15] tracking-tight text-balance">
+							Checking {stats.laws} Belgian tax and accounting laws found {faults.length} defects in the
+							enacted text, {tierCounts.high ?? 0} of them high-impact
+						</h1>
+						<p className="mt-1.5 text-xs text-muted-foreground">
+							{stats.articles.toLocaleString("en-US")} articles and{" "}
+							{stats.refs.toLocaleString("en-US")} cross-references checked in Lean 4 ·{" "}
+							{stats.rejected} false alarms rejected on review · federal, Flemish, Walloon, Brussels and EU
+							· {stats.asOf}
+							{filtered.length !== faults.length && (
+								<span className="ml-2 rounded bg-muted px-1.5 py-0.5 text-foreground">
+									Showing {filtered.length} of {faults.length}
+								</span>
+							)}
+						</p>
 					</div>
 					<div className="flex items-center gap-1">
 						{TIERS.map((t) => (
@@ -248,7 +275,7 @@ export function DefectBoard({ faults }: { faults: VerifiedFault[] }) {
 				</div>
 
 				{/* Grid */}
-				<div className="px-5 py-4 md:min-h-0 md:flex-1 md:overflow-y-auto">
+				<div className="flex flex-col px-5 py-4 md:min-h-0 md:flex-1 md:overflow-y-auto">
 					{groups.length === 0 ? (
 						<div className="grid h-full place-items-center text-xs text-muted-foreground">
 							No defects match.{" "}
@@ -260,7 +287,7 @@ export function DefectBoard({ faults }: { faults: VerifiedFault[] }) {
 						<div className="space-y-4">
 							{groups.map((g) => (
 								<div key={g.key} className="flex gap-4">
-									<div className="w-20 shrink-0 pt-2 sm:w-32">
+									<div className="w-20 shrink-0 pt-2 sm:w-32 xl:pt-3">
 										<GroupLabel groupBy={groupBy} value={g.key} count={g.items.length} />
 									</div>
 									<motion.div layout className="flex flex-1 flex-wrap gap-1.5">
@@ -279,10 +306,53 @@ export function DefectBoard({ faults }: { faults: VerifiedFault[] }) {
 							))}
 						</div>
 					)}
+
+					{/* What each type means: fills the space on wide screens */}
+					<div className="hidden pt-10 xl:block">
+						<div className="mb-3 text-[11px] font-medium uppercase tracking-[0.1em] text-muted-foreground">
+							What the squares mean
+						</div>
+						<div className="grid grid-cols-3 gap-2">
+							{FAMILY_ORDER.filter((f) => familyCounts[f]).map((fam) => {
+								const on = families.has(fam);
+								const dim = families.size > 0 && !on;
+								return (
+									<button
+										key={fam}
+										type="button"
+										onClick={() => toggle(families, fam, setFamilies)}
+										className={cn(
+											"flex items-start gap-3 rounded-lg border p-3 text-left transition-[opacity,background-color] cursor-pointer",
+											on ? "border-foreground/30 bg-muted" : "border-border hover:bg-muted/60",
+											dim && "opacity-45 hover:opacity-100",
+										)}
+									>
+										<span
+											className="grid h-8 w-8 shrink-0 place-items-center rounded-lg text-white"
+											style={{ backgroundColor: FAMILY_META[fam]?.color }}
+										>
+											<FamilyIcon family={fam} className="h-4 w-4" />
+										</span>
+										<span className="min-w-0">
+											<span className="flex items-baseline gap-2 text-xs font-medium text-foreground">
+												{FAMILY_SHORT[fam]}
+												<span className="tabular-nums font-normal text-muted-foreground">
+													{familyCounts[fam]}
+												</span>
+											</span>
+											<span className="mt-0.5 block text-[11px] leading-snug text-muted-foreground">
+												{FAMILY_PLAIN[fam]}
+											</span>
+										</span>
+									</button>
+								);
+							})}
+						</div>
+					</div>
 				</div>
 
-				{/* Legend */}
-				<div className="flex flex-wrap items-center gap-x-3.5 gap-y-1 border-t border-border px-5 py-2.5">
+				{/* Legend (small screens; wide screens get the explainer above) */}
+				<div className="flex flex-wrap xl:hidden items-center gap-x-3.5 gap-y-1 border-t border-border px-5 py-2.5">
 					{FAMILY_ORDER.filter((f) => familyCounts[f]).map((fam) => (
 						<button
 							key={fam}
@@ -414,14 +484,14 @@ function Square({
 			onFocus={() => onHover(fault.id)}
 			onClick={() => onSelect(fault.id)}
 			className={cn(
-				"relative grid h-9 w-9 place-items-center rounded-lg text-white cursor-pointer outline-none transition-[filter,box-shadow] duration-100 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+				"relative grid h-9 w-9 xl:h-11 xl:w-11 place-items-center rounded-lg text-white cursor-pointer outline-none transition-[filter,box-shadow] duration-100 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
 				"shadow-[inset_0_0_0_1px_rgb(255_255_255/0.12),0_1px_2px_rgb(10_10_10/0.08)]",
 				hovered && !selected && "brightness-110",
 				selected && "ring-2 ring-foreground ring-offset-2 ring-offset-background",
 			)}
 			style={{ backgroundColor: color, opacity: fault.severity === "low" ? 0.55 : 1 }}
 		>
-			<FamilyIcon family={fault.family} className="h-4 w-4" />
+			<FamilyIcon family={fault.family} className="h-4 w-4 xl:h-5 xl:w-5" />
 			{fault.severity === "high" && (
 				<span className="absolute -right-0.5 -top-0.5 h-2 w-2 rounded-full border-2 border-background bg-[var(--status-red-dot)]" />
 			)}
